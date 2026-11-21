@@ -927,3 +927,9 @@
 - Criado `concepts/moe-latente.md`.
 - Atualizados `index.md`, `categorias.md` (repositório e entidade em "Inferência local e runtime de modelos" e "Modelos abertos e treinamento de LLMs"; conceito em "Inferência local e runtime de modelos") e `README.md`.
 - Lidos `README.md` e `docs/models/edge0-145b.md` com autorização explícita do usuário.
+
+## [2026-11-21] ingest | H-mmer/pentest-agents
+- Criada `repos/github.com/h-mmer/pentest-agents.md`.
+- Criada `entities/h-mmer.md`.
+- Atualizados `index.md`, `categorias.md` (repositório e entidade em "Cibersegurança e operações de segurança" e "Harnesses e orquestração de agentes") e `README.md`.
+- Somente o `README.md` foi lido.

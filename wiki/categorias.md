@@ -62,6 +62,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [garrytan/gstack](repos/github.com/garrytan/gstack.md) — 23 especialistas e oito power tools no ciclo Think → Plan → Build → Review → Test → Ship → Reflect.
 - [google/elephant-goldfish-model](repos/github.com/google/elephant-goldfish-model.md) — Elephant (contexto profundo) rascunha a spec; Goldfish (contexto limpo) a revisa com sete skills; requer subagentes frescos para a fase de revisão.
 - [google-research/harness2](repos/github.com/google-research/harness2.md) — framework de pesquisa que otimiza automaticamente o harness de um agente por recursão Propose–Probe–Compose, com paper (arXiv:2610.14224) e três benchmarks profissionais.
+- [H-mmer/pentest-agents](repos/github.com/h-mmer/pentest-agents.md) — também nesta categoria pela orquestração de 50 agentes especializados em loop autônomo com dispatch inteligente, gate de validação e memória persistente por alvo.
 - [HarnessMD/munder-difflin](repos/github.com/harnessmd/munder-difflin.md) — app desktop que orquestra 12 CLIs em um escritório virtual, com hive de memória e gates humanos.
 - [hellosverre/claude-skins](repos/github.com/hellosverre/claude-skins.md) — mod `/skin`: redesenha tool calls, diffs, tabelas e Mermaid do Claude Code em dezesseis temas, repintáveis ou desenhados pelo próprio Claude.
 - [JohnnyVizz/claude-kit](repos/github.com/johnnyvizz/claude-kit.md) — skill `savvy-flow` (planeja, delega a subagentes, revisa) e dois mods de interface (`savvy-progress`, `session-band`) para o Claude Code.
@@ -101,6 +102,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Fosowl](entities/fosowl.md)
 - [garrytan](entities/garrytan.md)
 - [Google Research (google-research)](entities/google-research.md)
+- [H-mmer](entities/h-mmer.md)
 - [HarnessMD](entities/harnessmd.md)
 - [hellosverre](entities/hellosverre.md)
 - [Jesse Vincent (obra)](entities/obra.md)
@@ -292,6 +294,7 @@ tags: [navegacao, categorias, indice-tematico]
 > Conhecimento e ferramentas para agentes atuarem em defesa, resposta a incidentes, threat hunting e testes ofensivos autorizados.
 
 **Repositórios**
+- [H-mmer/pentest-agents](repos/github.com/h-mmer/pentest-agents.md) — framework autônomo de bug bounty com 50 agentes, gate de 7 perguntas, loop /autopilot com profundidade forçada, construtor de cadeias de exploit e banco de writeups com FAISS; para uso em testes autorizados.
 - [mukul975/Anthropic-Cybersecurity-Skills](repos/github.com/mukul975/anthropic-cybersecurity-skills.md) — 818 skills em 34 domínios, mapeadas a MITRE ATT&CK, NIST CSF 2.0, ATLAS, D3FEND, AI RMF e F3.
 - [SnailSploit/Claude-Red](repos/github.com/snailsploit/claude-red.md) — 78 skills exclusivamente ofensivas em 23 categorias, de SQLi a evasão de EDR, carregadas sob demanda.
 - [usestrix/strix](repos/github.com/usestrix/strix.md) — agentes autônomos de pentest que exploram o alvo dinamicamente e validam achados com provas de conceito reais, com orquestração multiagente ("Graph of Agents") e nove skills instaláveis em qualquer agente.
@@ -300,6 +303,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Cibersegurança com agentes](concepts/ciberseguranca-com-agentes.md)
 
 **Entidades**
+- [H-mmer](entities/h-mmer.md)
 - [mukul975](entities/mukul975.md)
 - [SnailSploit (Kai Aizen)](entities/snailsploit.md)
 - [Strix (usestrix)](entities/usestrix.md)

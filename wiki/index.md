@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-11-13 (2 repositórios: AlexsJones/llmfit, Edge0-AI/Edge0; 2 entidades: alexsjones, edge0-ai; 1 conceito: moe-latente)
+> Última atualização: 2026-11-21 (1 repositório: H-mmer/pentest-agents; 1 entidade: h-mmer)
 
 ## Repositórios
 
@@ -56,6 +56,7 @@
 - [himself65/trade-skills](repos/github.com/himself65/trade-skills.md) — plugin e skill de opções multi-leg para Claude Code com base de conhecimento OKF de 37 armadilhas e estudos de caso reais.
 - [heygen-com/hyperframes](repos/github.com/heygen-com/hyperframes.md) — framework que renderiza MP4 determinístico a partir de HTML, CSS, mídia e animações seekable, com CLI e 21 skills para agentes.
 - [HKUDS/Vibe-Trading](repos/github.com/hkuds/vibe-trading.md) — workspace de pesquisa financeira com 90 skills, 29 fontes de dados, backtest, 82 tools MCP e execução limitada por mandato.
+- [H-mmer/pentest-agents](repos/github.com/h-mmer/pentest-agents.md) — framework autônomo de bug bounty com 50 agentes, 26 comandos, 19 ferramentas CLI, 2 servidores MCP e suporte a 7 plataformas de agente de código.
 - [Instituto-IA-LNCC/manaca-1b-base](repos/github.com/instituto-ia-lncc/manaca-1b-base.md) — modelo base de ~1,72B treinado do zero para português do Brasil, com corpus, tokenizador, pré-treino em Megatron-LM e avaliação pareada em pipeline Docker reproduzível.
 - [Jakeschincariol/trader-skill](repos/github.com/jakeschincariol/trader-skill.md) — 11 skills de trading para Claude: copycat de 13F, Pelosi tracker, dimensionamento de orçamento, risco e execução via Alpaca; nunca executa sem aprovação explícita.
 - [jo-inc/camofox-browser](repos/github.com/jo-inc/camofox-browser.md) — servidor REST de browser headless com anti-detecção, snapshots de acessibilidade, refs estáveis e sessões isoladas para agentes.
@@ -266,6 +267,7 @@
 - [himself65](entities/himself65.md) — autor de trade-skills e da convenção finance-skills para plugins de trading de opções no Claude Code.
 - [HeyGen](entities/heygen.md) — empresa de vídeo com avatares que publica o HyperFrames como motor de renderização open source para agentes.
 - [HKUDS](entities/hkuds.md) — Data Intelligence Lab @ HKU, laboratório que publica Vibe-Trading, OpenSpace, ClawTeam e outros projetos de agentes.
+- [H-mmer](entities/h-mmer.md) — autor do pentest-agents, framework autônomo de bug bounty com 50 agentes e suporte a sete plataformas de agente de código.
 - [Instituto de IA do LNCC (Instituto-IA-LNCC)](entities/instituto-ia-lncc.md) — organização do LNCC que publica o Manacá-1B, LLM aberto para português do Brasil, em cooperação com o NII/LLM-jp.
 - [Jakeschincariol](entities/jakeschincariol.md) — Jake Schincariol, autor do trader-skill, coleção de 11 skills de trading baseadas em dados públicos do SEC e do Congresso.
 - [Jesse Vincent (obra)](entities/obra.md) — autor do superpowers, metodologia de desenvolvimento com skills que disparam automaticamente sobre mais de uma dezena de harnesses de agente.
