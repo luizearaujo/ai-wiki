@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-11-21 (1 repositório: H-mmer/pentest-agents; 1 entidade: h-mmer)
+> Última atualização: 2026-12-13 (1 repositório: RitOnchain/awesome-claude-trading; 1 entidade: RitOnchain)
 
 ## Repositórios
 
@@ -97,6 +97,7 @@
 - [pizza-bot-app/pizza-bot](repos/github.com/pizza-bot-app/pizza-bot.md) — inbox local-first para trabalho de agentes de longa duração sobre DeepAgents/LangGraph, com filas Unread/Action, checkpoint, aprovações humanas e skills como subagentes; desenvolvido na Amazon.
 - [PrismML-Eng/Bonsai-demo](repos/github.com/prismml-eng/bonsai-demo.md) — demo para rodar localmente a família Bonsai 2 (2B–27B) com pesos ternários (~1,75 bit/peso) e 98,2% de retenção declarada frente ao FP16.
 - [remotion-dev/skills](repos/github.com/remotion-dev/skills.md) — doze skills oficiais do Remotion para criação, markup, render, mapas animados e legendas em projetos de vídeo programático.
+- [RitOnchain/awesome-claude-trading](repos/github.com/ritonchain/awesome-claude-trading.md) — curso gratuito de trading quantitativo em formato GitHub, com 44 estratégias, 13 backtests executáveis e material específico sobre usar o Claude como tutor e pesquisador quant.
 - [shareAI-lab/learn-claude-code](repos/github.com/shareai-lab/learn-claude-code.md) — curso de 17 lições que reconstrói mecanismos de agent harness do zero em Python runnable, usando o Claude Code como estudo de caso.
 - [sandbox-quantum/switch](repos/github.com/sandbox-quantum/switch.md) — plataforma open-source que integra agentes de IA (Claude Code, Codex, Antigravity...) em Slack, Teams, Discord e outras mensagerias, com canais como salas de colaboração humano-agente via MCP.
 - [SnailSploit/Claude-Red](repos/github.com/snailsploit/claude-red.md) — 78 skills de segurança ofensiva em 23 categorias, carregadas sob demanda por gatilhos conversacionais.
@@ -309,6 +310,7 @@
 - [Pizza Bot (pizza-bot-app)](entities/pizza-bot-app.md) — organização que publica o Pizza Bot, inbox local-first para trabalho de agentes de IA, desenvolvido na Amazon.
 - [PrismML](entities/prismml.md) — empresa criadora da família Bonsai, modelos quantizados em ternário/1-bit para rodar LLMs de ~27B localmente.
 - [Remotion (remotion-dev)](entities/remotion-dev.md) — organização mantenedora do framework Remotion e das suas Agent Skills oficiais.
+- [RitOnchain](entities/ritonchain.md) — autor pseudônimo do awesome-claude-trading, publica conteúdo diário de IA e trading no X.
 - [Rohan Verma (MODSetter)](entities/modsetter.md) — autor do SurfSense, app desktop air-gapped alternativo ao Notebook LM.
 - [sandbox-quantum](entities/sandbox-quantum.md) — organização por trás do Switch, plataforma de integração de agentes de IA em apps de mensageria corporativos.
 - [shareAI (shareAI-lab)](entities/shareai-lab.md) — organização de Singapura mantenedora do curso learn-claude-code e dos projetos irmãos Kode-CLI e claw0.

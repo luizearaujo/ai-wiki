@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-10-25
+updated: 2026-12-13
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -482,6 +482,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [HKUDS/Vibe-Trading](repos/github.com/hkuds/vibe-trading.md) — workspace de pesquisa financeira com 90 skills, 30 presets de swarm, backtest cross-market e execução live limitada por mandato.
 - [Jakeschincariol/trader-skill](repos/github.com/jakeschincariol/trader-skill.md) — 11 skills encadeadas (SEC EDGAR 13F, rastreamento de mandatos do Congresso, dimensionamento, corretora Alpaca, risco, imposto) com confirmação explícita antes de qualquer ordem; Python stdlib, paper trading por padrão.
 - [openbq-org/OpenBB](repos/github.com/openbq-org/openbb.md) — Open Data Platform que conecta fontes financeiras a Python, Excel, MCP e REST para analistas, quants e agentes de IA.
+- [RitOnchain/awesome-claude-trading](repos/github.com/ritonchain/awesome-claude-trading.md) — curso gratuito de trading quantitativo em formato GitHub, com mapa de aprendizado em 7 estágios, 44 estratégias, 13 backtests executáveis e prompts/workflows/MCP específicos para usar o Claude como tutor e pesquisador quant.
 - [TauricResearch/TradingAgents](repos/github.com/tauricresearch/tradingagents.md) — firma de trading simulada em LangGraph, com quatro analistas, debate bullish/bearish, risco, gestor de portfólio, memory log e backtest.
 - [The-Swarm-Corporation/AutoHedge](repos/github.com/the-swarm-corporation/autohedge.md) — pipeline Director → Quant → Risk → Execution com execução autônoma em Solana; README curto, sem backtest publicado.
 
@@ -494,6 +495,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [HKUDS](entities/hkuds.md)
 - [jakeschincariol](entities/jakeschincariol.md)
 - [openbq-org](entities/openbq-org.md)
+- [RitOnchain](entities/ritonchain.md)
 - [Tauric Research](entities/tauricresearch.md)
 - [The Swarm Corporation](entities/the-swarm-corporation.md)
 

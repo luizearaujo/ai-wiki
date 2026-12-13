@@ -933,3 +933,9 @@
 - Criada `entities/h-mmer.md`.
 - Atualizados `index.md`, `categorias.md` (repositório e entidade em "Cibersegurança e operações de segurança" e "Harnesses e orquestração de agentes") e `README.md`.
 - Somente o `README.md` foi lido.
+
+## [2026-12-13] ingest | RitOnchain/awesome-claude-trading
+- Criada `repos/github.com/ritonchain/awesome-claude-trading.md`.
+- Criada `entities/ritonchain.md`.
+- Atualizados `index.md`, `categorias.md` (repositório e entidade em "Análise financeira e trading") e `README.md`.
+- Somente o `README.md` foi lido.
