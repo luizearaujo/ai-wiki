@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -523,6 +523,7 @@ tags: [navegacao, categorias, indice-tematico]
 > Execução de modelos de linguagem em hardware próprio, com decisões explícitas sobre onde os pesos residem e como o runtime troca capacidade por latência.
 
 **Repositórios**
+- [alesha-pro/llm.asm](repos/github.com/alesha-pro/llm.asm.md) — sistema operacional Ring-0 autoevolutivo e motor de inferência GPU em x86-64 NASM e SASS Ampere montado à mão, sem Linux, CUDA ou driver NVIDIA; números de desempenho não verificados além do próprio README.
 - [AlexsJones/llmfit](repos/github.com/alexsjones/llmfit.md) — CLI/TUI em Rust que detecta CPU, RAM, GPU e VRAM e recomenda, por scoring multidimensional, quais modelos open-source (GGUF, AWQ, GPTQ, EXL2) rodam bem no hardware, com benchmarks comunitários e API REST.
 - [Anil-matcha/Open-Generative-AI](repos/github.com/anil-matcha/open-generative-ai.md) — também nesta categoria pelos dois motores de inferência local do app desktop (sd.cpp bundled; Wan2GP via instalação própria ou servidor MCP remoto) para modelos de imagem/vídeo, em vez de LLMs.
 - [Comfy-Org/ComfyUI](repos/github.com/comfy-org/comfyui.md) — também nesta categoria pelo weight streaming assíncrono que roda modelos de difusão grandes com apenas 4GB de VRAM, mesmo princípio de troca memória↔latência do colibri aplicado a imagem/vídeo em vez de MoE de texto.
@@ -544,6 +545,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Streaming de experts em MoE](concepts/streaming-de-experts-em-moe.md)
 
 **Entidades**
+- [Alexey Fateev (alesha-pro)](entities/alesha-pro.md)
 - [AlexsJones (Alex Jones)](entities/alexsjones.md)
 - [Comfy Org](entities/comfy-org.md)
 - [Drumih (Andrey Mikhaylov)](entities/drumih.md)

@@ -2,12 +2,13 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-17 (1 repositório: Vigil-SOC/vigil; 2 entidades: Vigil-SOC, DeepTempo)
+> Última atualização: 2026-12-17 (1 repositório: alesha-pro/llm.asm; 1 entidade: alesha-pro)
 
 ## Repositórios
 
 - [addyosmani/agent-skills](repos/github.com/addyosmani/agent-skills.md) — Pacote de 25 skills de engenharia de produção que codifica spec, plano, build, teste, revisão e lançamento como workflows com gates de verificação para agentes.
 - [affaan-m/ECC](repos/github.com/affaan-m/ecc.md) — harness de agente com 71 agentes, 311 skills, memória portátil e AgentShield; processo de engenharia sobre Claude Code, Codex e outros clientes.
+- [alesha-pro/llm.asm](repos/github.com/alesha-pro/llm.asm.md) — sistema operacional Ring-0 autoevolutivo e motor de inferência GPU escrito inteiramente em x86-64 NASM e SASS Ampere montado à mão, sem Linux, CUDA ou driver NVIDIA.
 - [AlexsJones/llmfit](repos/github.com/alexsjones/llmfit.md) — CLI/TUI em Rust que detecta hardware (CPU, RAM, GPU, VRAM) e recomenda, por scoring multidimensional, quais modelos open-source rodam bem no hardware detectado.
 - [amosblomqvist/learnharness](repos/github.com/amosblomqvist/learnharness.md) — harness de agente para aprendizado personalizado: avalia, mapeia dependências, ensina em etapas e reforça com exercícios adaptativos, com grafo de conhecimento local persistente.
 - [AgriciDaniel/claude-ads](repos/github.com/agricidaniel/claude-ads.md) — skill de mídia paga que audita contas em 12 plataformas com achado, evidência, cobertura e escrita gated por capacidade.
@@ -217,6 +218,7 @@
 
 - [Addy Osmani (addyosmani)](entities/addyosmani.md) — Engenheiro conhecido por performance web e autor do `agent-skills`, coleção de skills de engenharia de produção.
 - [affaan-m](entities/affaan-m.md) — Affaan Mustafa, autor do ECC, harness de agente com foco em processo, memória e segurança.
+- [Alexey Fateev (alesha-pro)](entities/alesha-pro.md) — autor do llm.asm, sistema operacional e motor de inferência GPU em assembly bare-metal.
 - [AlexsJones (Alex Jones)](entities/alexsjones.md) — engenheiro de software e autor do llmfit, CLI em Rust para detecção de hardware e recomendação de modelos open-source compatíveis.
 - [amosblomqvist](entities/amosblomqvist.md) — Amos Blomqvist, autor do LearnHarness, harness de agente para aprendizado personalizado com grafo de conhecimento persistente.
 - [Agrici Daniel (AgriciDaniel)](entities/agricidaniel.md) — autor do Claude Ads e de skills abertas de marketing para Claude e Codex.

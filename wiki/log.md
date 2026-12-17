@@ -946,3 +946,10 @@
 - Atualizado `concepts/ciberseguranca-com-agentes.md` (novo exemplo defensivo em "Onde aparece" e nas fontes).
 - Atualizados `index.md`, `categorias.md` (repositório e entidades em "Cibersegurança e operações de segurança") e `README.md`.
 - Somente o `README.md` foi lido.
+
+## [2026-12-17] ingest | alesha-pro/llm.asm
+- Criada `repos/github.com/alesha-pro/llm.asm.md`.
+- Criada `entities/alesha-pro.md`.
+- Atualizados `index.md`, `categorias.md` (repositório e entidade em "Inferência local e runtime de modelos") e `README.md`.
+- Números de desempenho e auditoria do README marcados como não verificados por fonte independente.
+- Somente o `README.md` foi lido.
