@@ -298,15 +298,18 @@ tags: [navegacao, categorias, indice-tematico]
 - [mukul975/Anthropic-Cybersecurity-Skills](repos/github.com/mukul975/anthropic-cybersecurity-skills.md) — 818 skills em 34 domínios, mapeadas a MITRE ATT&CK, NIST CSF 2.0, ATLAS, D3FEND, AI RMF e F3.
 - [SnailSploit/Claude-Red](repos/github.com/snailsploit/claude-red.md) — 78 skills exclusivamente ofensivas em 23 categorias, de SQLi a evasão de EDR, carregadas sob demanda.
 - [usestrix/strix](repos/github.com/usestrix/strix.md) — agentes autônomos de pentest que exploram o alvo dinamicamente e validam achados com provas de conceito reais, com orquestração multiagente ("Graph of Agents") e nove skills instaláveis em qualquer agente.
+- [Vigil-SOC/vigil](repos/github.com/vigil-soc/vigil.md) — único defensivo puro desta categoria: SOC de IA agêntica open source com agentes de triagem, investigação, threat hunting, correlação e resposta sobre MCP, daemon autônomo e aprovação humana obrigatória para ações externas.
 
 **Conceitos**
 - [Cibersegurança com agentes](concepts/ciberseguranca-com-agentes.md)
 
 **Entidades**
+- [DeepTempo](entities/deeptempo.md)
 - [H-mmer](entities/h-mmer.md)
 - [mukul975](entities/mukul975.md)
 - [SnailSploit (Kai Aizen)](entities/snailsploit.md)
 - [Strix (usestrix)](entities/usestrix.md)
+- [Vigil-SOC](entities/vigil-soc.md)
 
 ## Privacidade e conformidade regulatória
 

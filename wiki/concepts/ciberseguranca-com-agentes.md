@@ -3,7 +3,7 @@ type: concept
 aliases: [Cibersegurança com agentes, Agentic cybersecurity, Segurança ofensiva e defensiva com agentes, AI security agents]
 status: draft
 created: 2026-10-19
-updated: 2026-10-21
+updated: 2026-12-17
 tags: [ciberseguranca, agentes, red-team, blue-team, dfir, skills]
 ---
 
@@ -35,6 +35,7 @@ Os padrões observados:
 - [affaan-m/ECC](../repos/github.com/affaan-m/ecc.md) — AgentShield e agentes de segurança que auditam hooks, MCP e permissões da configuração do agente.
 - [littledivy/mimic](../repos/github.com/littledivy/mimic.md) — captura de tráfego autenticado e geração de cliente, com atenção a certificate pinning e DPoP.
 - [usestrix/strix](../repos/github.com/usestrix/strix.md) — agentes autônomos que exploram o alvo dinamicamente e validam achados com provas de conceito reais, não só heurística; orquestração multiagente ("Graph of Agents") para recon, exploração e pós-exploração em paralelo, com nove skills instaláveis em qualquer agente compatível com SKILL.md.
+- [Vigil-SOC/vigil](../repos/github.com/vigil-soc/vigil.md) — caso defensivo: SOC agêntico com agentes especialistas por papel (triagem, investigação, threat hunting, resposta), playbooks em Markdown, integrações via MCP e aprovação humana obrigatória para toda ação externa.
 
 ## Trade-offs
 
@@ -63,3 +64,4 @@ Os padrões observados:
 - [morluto/rea](../repos/github.com/morluto/rea.md) e [affaan-m/ECC](../repos/github.com/affaan-m/ecc.md) — páginas existentes da wiki, usadas como comparação.
 - [littledivy/mimic](../repos/github.com/littledivy/mimic.md) — página existente da wiki, usada como exemplo de captura de tráfego.
 - [usestrix/strix](../repos/github.com/usestrix/strix.md) — README no commit `fde37a149fc942dd107666441a1989f187d30c3b` (consultado em 2026-10-21).
+- [Vigil-SOC/vigil](../repos/github.com/vigil-soc/vigil.md) — README no commit `2a3a990e00f622f336d84659d135a76646147733` (consultado em 2026-12-17).

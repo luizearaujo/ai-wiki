@@ -939,3 +939,10 @@
 - Criada `entities/ritonchain.md`.
 - Atualizados `index.md`, `categorias.md` (repositório e entidade em "Análise financeira e trading") e `README.md`.
 - Somente o `README.md` foi lido.
+
+## [2026-12-17] ingest | Vigil-SOC/vigil
+- Criada `repos/github.com/vigil-soc/vigil.md`.
+- Criadas `entities/vigil-soc.md` e `entities/deeptempo.md`.
+- Atualizado `concepts/ciberseguranca-com-agentes.md` (novo exemplo defensivo em "Onde aparece" e nas fontes).
+- Atualizados `index.md`, `categorias.md` (repositório e entidades em "Cibersegurança e operações de segurança") e `README.md`.
+- Somente o `README.md` foi lido.

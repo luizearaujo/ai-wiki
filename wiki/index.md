@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-13 (1 repositório: RitOnchain/awesome-claude-trading; 1 entidade: RitOnchain)
+> Última atualização: 2026-12-17 (1 repositório: Vigil-SOC/vigil; 2 entidades: Vigil-SOC, DeepTempo)
 
 ## Repositórios
 
@@ -118,6 +118,7 @@
 - [vastsa/PI-Desktop](repos/github.com/vastsa/pi-desktop.md) — workspace desktop local-first para agentes, sobre o runtime `pi`, com sessões persistentes, subagentes e Worker Sessions, permissões e plugins `.piplug`.
 - [vercel-labs/agent-browser](repos/github.com/vercel-labs/agent-browser.md) — CLI Rust de automação de navegador para agentes, com daemon sobre CDP, snapshots de acessibilidade e servidor MCP.
 - [vercel-labs/agent-skills](repos/github.com/vercel-labs/agent-skills.md) — oito skills oficiais da Vercel: auditoria de projeto, boas práticas React/Next.js/React Native, guidelines de design e escrita, e deploy "claimable".
+- [Vigil-SOC/vigil](repos/github.com/vigil-soc/vigil.md) — SOC de IA agêntica open source com humano "on the loop": agentes triam, investigam e caçam ameaças sobre MCP, com daemon autônomo e toda ação externa sujeita a aprovação humana.
 - [virgiliojr94/book-to-skill](repos/github.com/virgiliojr94/book-to-skill.md) — converte um livro ou pasta de documentos em uma Agent Skill com capítulos carregados sob demanda, 24×–51× menos tokens que despejar o livro no contexto.
 - [volcengine/OpenViking](repos/github.com/volcengine/openviking.md) — banco de contexto open-source que unifica memória, conhecimento e skills de agente num filesystem virtual `viking://`, da Volcano Engine (ByteDance).
 - [VoltAgent/awesome-claude-code-subagents](repos/github.com/voltagent/awesome-claude-code-subagents.md) — coleção curada de 161+ subagentes para Claude Code em 10 categorias, instaláveis individualmente ou como plugin por categoria.
@@ -241,6 +242,7 @@
 - [croffasia](entities/croffasia.md) — Andrii Poluosmak, autor do It's a Plan, issue tracker self-hosted com agentes de IA como membros de equipe.
 - [D4Vinci](entities/d4vinci.md) — Karim Shoair, especialista em web scraping no Egito, criador do Scrapling.
 - [Daniel Avila (davila7)](entities/davila7.md) — autor do claude-code-templates, catálogo e CLI de instalação de componentes para Claude Code.
+- [DeepTempo](entities/deeptempo.md) — patrocinadora do Vigil e criadora da LogLM, modelo de fundação para detecção de anomalia comportamental, integrado via MCP.
 - [DeusData](entities/deusdata.md) — organização criadora do codebase-memory-mcp, servidor MCP local de análise e grafo de conhecimento de código.
 - [DietrichGebert](entities/dietrichgebert.md) — Autor do `ponytail`, skill que orienta agentes a aplicar YAGNI e escrever o mínimo necessário.
 - [Drumih](entities/drumih.md) — Andrey Mikhaylov, engenheiro iOS e Metal, autor do TurboFieldfare, runtime de inferência para Gemma 4 26B-A4B em Apple Silicon.
@@ -331,6 +333,7 @@
 - [Upstash (upstash)](entities/upstash.md) — Serverless Data Platform, mantenedora do Context7, servidor MCP e CLI de documentação atual para agentes.
 - [vastsa](entities/vastsa.md) — Lan, autor do PI-Desktop, workspace desktop local-first e extensível por plugins para agentes.
 - [Vercel Labs (vercel-labs)](entities/vercel-labs.md) — organização experimental da Vercel, mantenedora da coleção oficial de Agent Skills.
+- [Vigil-SOC](entities/vigil-soc.md) — organização mantenedora do Vigil, SOC de IA agêntica open source fundada por ex-fundadores da StackStorm.
 - [Vincenzo Fornaro (JustVugg)](entities/vincenzo-fornaro.md) — autor do colibri, motor de inferência em C que roda MoE de centenas de bilhões de parâmetros em hardware doméstico.
 - [Virgilio Junior (virgiliojr94)](entities/virgiliojr94.md) — SRE autor do book-to-skill, que converte livros e documentos em Agent Skills com capítulos sob demanda.
 - [Volcengine](entities/volcengine.md) — braço de cloud e IA da ByteDance, mantenedor do OpenViking, banco de contexto open-source para agentes.
