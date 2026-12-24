@@ -10,7 +10,7 @@ language: TypeScript
 status: active
 created: 2026-10-19
 ingested: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-24
 tags: [video, html, agentes, skills, renderizacao, animacao, ffmpeg]
 ---
 
@@ -156,6 +156,7 @@ npx hyperframes add data-chart            # gráfico animado
 - **Mantido por:** [HeyGen](../../../entities/heygen.md).
 - **Conceitos:** [Produção de vídeo agêntica](../../../concepts/producao-de-video-agentica.md) — skills e ciclo de produção; [Agent skills](../../../concepts/agent-skills.md) — 21 skills com router e carregamento sob demanda; [Design system com agentes](../../../concepts/design-system-com-agentes.md) — `frame.md` como superset de `DESIGN.md`; [Artefatos HTML autocontidos](../../../concepts/artefatos-html-autocontidos.md) — composição em HTML puro.
 - **Alternativas:** [calesthio/OpenMontage](../../github.com/calesthio/openmontage.md) — orquestra pipelines e usa HyperFrames como renderizador entre outras opções; Remotion (não documentado na wiki) — autoria em React.
+- **Usado por:** [petergyang/video-explainer](../petergyang/video-explainer.md) — skill que usa HyperFrames como renderizador de vídeo 1080p.
 - **Stack:** Node.js, TypeScript, Puppeteer, FFmpeg, GSAP, Three.js, AWS Lambda.
 
 ## Perguntas abertas

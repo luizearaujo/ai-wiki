@@ -3,7 +3,7 @@ type: concept
 aliases: [Produção de vídeo agêntica, Agentic video production, Vídeo com agentes]
 status: draft
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-24
 tags: [agentes, video, producao, pipelines, skills]
 ---
 
@@ -49,6 +49,7 @@ O custo e a qualidade dependem de uma decisão central: **gerar** ativos (modelo
 - [heygen-com/hyperframes](../repos/github.com/heygen-com/hyperframes.md) — a camada de renderização e o método: composição em HTML puro com timing por atributos, animação seekable, preview, lint e render determinístico; 21 skills cobrem planejamento, escrita, mídia, áudio e workflows como vídeo de lançamento, explicador e PR-to-video.
 - [graphify-labs/graphify](../repos/github.com/graphify-labs/graphify.md) — não produz vídeo, mas o mesmo padrão de skill + pipeline determinístico + verificação aparece na indexação de código.
 - [SynkraAI/aiox-core](../repos/github.com/synkraai/aiox-core.md) — orquestração por artefatos e etapas, análoga ao encadeamento de um pipeline de produção.
+- [petergyang/video-explainer](../repos/github.com/petergyang/video-explainer.md) — skill (não aplicação própria) que roda roteiro, verificação de fatos, geração de visuais/voiceover/legendas, QA automatizado por um segundo agente e uma página de revisão com comentários ancorados a frames; usa HyperFrames como renderizador.
 
 ## Trade-offs
 
@@ -74,3 +75,4 @@ O custo e a qualidade dependem de uma decisão central: **gerar** ativos (modelo
 
 - [calesthio/OpenMontage](../repos/github.com/calesthio/openmontage.md) — README no commit `c8066452325cb57c8fc1ba8c2a71b6e8842e6b65` (consultado em 2026-10-19).
 - [heygen-com/hyperframes](../repos/github.com/heygen-com/hyperframes.md) — README no commit `aa63a8c70d8549d55533efdc7ed6d6559331b38c` (consultado em 2026-10-19). Somente o README foi lido.
+- [petergyang/video-explainer](../repos/github.com/petergyang/video-explainer.md) — README no commit `be2f729161585be2482f6a5699e8cfb47da3daeb` (consultado em 2026-12-24). Somente o README foi lido.

@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-24 (reingestão: kalil0321/reverse-api-engineer)
+> Última atualização: 2026-12-24 (3 repositórios: anshpay/simbox, lymvista/DeskDive, petergyang/video-explainer; 2 entidades: anshpay, lymvista)
 
 ## Repositórios
 
@@ -14,6 +14,7 @@
 - [AgriciDaniel/claude-ads](repos/github.com/agricidaniel/claude-ads.md) — skill de mídia paga que audita contas em 12 plataformas com achado, evidência, cobertura e escrita gated por capacidade.
 - [AgriciDaniel/claude-seo](repos/github.com/agricidaniel/claude-seo.md) — plugin gratuito de auditoria de SEO para Claude Code com 26 sub-skills e 19 agentes especialistas, cobrindo SEO técnico, E-E-A-T, schema, GEO, local e e-commerce.
 - [Anil-matcha/Open-Generative-AI](repos/github.com/anil-matcha/open-generative-ai.md) — estúdio self-hosted de geração de imagem/vídeo sobre 600+ modelos via MuAPI, com app desktop e dois motores de inferência local.
+- [anshpay/simbox](repos/github.com/anshpay/simbox.md) — servidor MCP com 19 ferramentas de snapshot/fork/injeção de falha/diff/verificação para agentes, mais CLI de simuladores Apple/Android sem Mac.
 - [anthropics/skills](repos/github.com/anthropics/skills.md) — Repositório oficial da Anthropic com exemplos de Agent Skills, a especificação do formato e as skills de documento que também alimentam o Claude.
 - [ayghri/i-have-adhd](repos/github.com/ayghri/i-have-adhd.md) — skill de dez regras de estilo de saída direto, sem rodeios, para agentes de código.
 - [bilawalsidhu/gods-eye-view](repos/github.com/bilawalsidhu/gods-eye-view.md) — globo 3D ao vivo com aviões, navios, satélites e câmeras públicas, controlado por voz via agente de IA em tempo real com 30 ferramentas; também se expõe como servidor MCP.
@@ -72,6 +73,7 @@
 - [lfnovo/open-notebook](repos/github.com/lfnovo/open-notebook.md) — alternativa self-hosted ao Notebook LM, com mais de 20 provedores de modelo, busca full-text/vetorial e geração de podcast multi-falante.
 - [LibreChat-AI/LibreChat](repos/github.com/librechat-ai/librechat.md) — plataforma self-hosted de chat com IA que unifica todos os grandes provedores, com Agentes, MCP, Skills, Code Interpreter e Artifacts; antes `danny-avila/LibreChat`.
 - [littledivy/mimic](repos/github.com/littledivy/mimic.md) — captura tráfego de app iOS/web via mitmproxy, extrai auth e usa Claude para gerar um cliente Python chamável como biblioteca.
+- [lymvista/DeskDive](repos/github.com/lymvista/deskdive.md) — controle de desktop nativo em Rust para Linux/macOS/Windows, com qualquer modelo via MCP/ACP e confirmação local que chamadas MCP externas não conseguem aprovar.
 - [MadsLorentzen/ai-job-search](repos/github.com/madslorentzen/ai-job-search.md) — framework de candidatura a emprego sobre Claude Code: avaliação de vaga, redação de CV/carta em LaTeX, revisão drafter-reviewer e preparo de entrevista.
 - [MakazhanAlpamys/Soup](repos/github.com/makazhanalpamys/soup.md) — CLI Python que fine-tuna qualquer modelo do HuggingFace a partir de um único YAML, com layer streaming para treinar modelos 8B em GPUs laptop de 4 GB de VRAM.
 - [mattpocock/skills](repos/github.com/mattpocock/skills.md) — Coleção de skills pequenas e compostas para engenharia com agentes — grilling, domínio compartilhado, TDD, design de módulos e produtividade — instaláveis em Claude Code, Codex, Copilot, Gemini CLI e outros.
@@ -95,6 +97,7 @@
 - [oso95/scroll-world](repos/github.com/oso95/scroll-world.md) — agent skill que gera landing pages de voo contínuo por cenas de IA, conduzido por scroll, com pipeline de imagem/vídeo via Monid, Higgsfield ou Codex.
 - [pbakaus/impeccable](repos/github.com/pbakaus/impeccable.md) — Linguagem de design para agentes de código com skill de 24 comandos, iteração visual no navegador e detector determinístico de 61 regras contra vícios do frontend gerado por IA.
 - [petergyang/no-ai-slop](repos/github.com/petergyang/no-ai-slop.md) — mais de 20 padrões de escrita por IA removidos preservando a voz do autor, com comando de detecção e modo satírico.
+- [petergyang/video-explainer](repos/github.com/petergyang/video-explainer.md) — skill `/video-explainer` que gera vídeo explicativo curto (Motion, Illustrated ou 3D) com roteiro, voiceover, legendas e página de revisão, renderizando com HyperFrames.
 - [pizza-bot-app/pizza-bot](repos/github.com/pizza-bot-app/pizza-bot.md) — inbox local-first para trabalho de agentes de longa duração sobre DeepAgents/LangGraph, com filas Unread/Action, checkpoint, aprovações humanas e skills como subagentes; desenvolvido na Amazon.
 - [PrismML-Eng/Bonsai-demo](repos/github.com/prismml-eng/bonsai-demo.md) — demo para rodar localmente a família Bonsai 2 (2B–27B) com pesos ternários (~1,75 bit/peso) e 98,2% de retenção declarada frente ao FP16.
 - [remotion-dev/skills](repos/github.com/remotion-dev/skills.md) — doze skills oficiais do Remotion para criação, markup, render, mapas animados e legendas em projetos de vídeo programático.
@@ -226,6 +229,7 @@
 - [Alexander Galea (zazencodes)](entities/zazencodes.md) — engenheiro de IA e fundador do ZazenCodes, publica o código-fonte dos próprios vídeos sobre agentes e ferramentas de desenvolvimento.
 - [Andrej Karpathy (karpathy)](entities/andrej-karpathy.md) — autor do gist `llm-wiki`, que descreve o padrão de wiki pessoal mantida por LLM.
 - [Anil Chandra Naidu Matcha (Anil-matcha)](entities/anil-matcha.md) — autor do Open-Generative-AI, estúdio self-hosted de geração de imagem/vídeo via MuAPI.
+- [Ansh (anshpay)](entities/anshpay.md) — autor do Simbox, motor de verificação MCP para agentes e CLI de simuladores Apple/Android sem Mac.
 - [Anthropic (anthropics)](entities/anthropics.md) — empresa de pesquisa em IA e criadora do Claude, mantenedora do repositório oficial de referência para Agent Skills.
 - [Ayoub Ghriss (ayghri)](entities/ayghri.md) — pesquisador de ML no grupo CLIMB research, Universidade do Colorado Boulder, autor da skill `i-have-adhd`.
 - [Bayram Annakov (BayramAnnakov)](entities/bayramannakov.md) — Founder & CEO da onsa.ai, autor do claude-reflect e do reflect-mod, que transformam correções de prompt em regras de CLAUDE.md.
@@ -287,6 +291,7 @@
 - [LibreChat AI (LibreChat-AI)](entities/librechat-ai.md) — organização que hoje mantém o LibreChat, antes na conta pessoal de Danny Avila.
 - [littledivy](entities/littledivy.md) — autor do mimic, ferramenta de captura de tráfego e geração de cliente Python via Claude.
 - [Luis Novo (lfnovo)](entities/lfnovo.md) — autor do Open Notebook, alternativa self-hosted ao Notebook LM, e da biblioteca Esperanto.
+- [lymvista](entities/lymvista.md) — autor do DeskDive, alternativa nativa em Rust ao OpenAI Skydive para controle de desktop por agentes.
 - [Mads Lorentzen (MadsLorentzen)](entities/madslorentzen.md) — geofísico autor do ai-job-search, framework de candidatura a emprego sobre Claude Code.
 - [MakazhanAlpamys (Alpamys Makazhan)](entities/makazhanalpamys.md) — autor do Soup CLI e da técnica de layer streaming para fine-tuning de modelos 8B em GPUs laptop de 4 GB de VRAM.
 - [mastepanoski](entities/mastepanoski.md) — autor da coleção `claude-skills`, incluindo a skill de auditoria de UX.
@@ -310,7 +315,7 @@
 - [oso95 (cyw)](entities/oso95.md) — autor do scroll-world, agent skill que gera landing pages de voo contínuo por cenas geradas por IA.
 - [Palash Debnath (debpalash)](entities/debpalash.md) — criador do VoiceStudio e CTO da Yupcha, baseado na Índia.
 - [Paul Bakaus (pbakaus)](entities/pbakaus.md) — criador do Impeccable e, segundo a bio, do jQuery UI; tecnólogo criativo no Google.
-- [Peter Yang (petergyang)](entities/petergyang.md) — líder de produto e fundador da Behind the Craft, autor da skill No AI Slop.
+- [Peter Yang (petergyang)](entities/petergyang.md) — líder de produto e fundador da Behind the Craft, autor das skills No AI Slop e Video Explainer.
 - [Pizza Bot (pizza-bot-app)](entities/pizza-bot-app.md) — organização que publica o Pizza Bot, inbox local-first para trabalho de agentes de IA, desenvolvido na Amazon.
 - [PrismML](entities/prismml.md) — empresa criadora da família Bonsai, modelos quantizados em ternário/1-bit para rodar LLMs de ~27B localmente.
 - [Remotion (remotion-dev)](entities/remotion-dev.md) — organização mantenedora do framework Remotion e das suas Agent Skills oficiais.

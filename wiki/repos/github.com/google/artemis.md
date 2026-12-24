@@ -10,7 +10,7 @@ language: Python
 status: active
 created: 2026-10-24
 ingested: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-24
 tags: [navegacao-web-agentica, mcp, agent-harness]
 ---
 
@@ -84,6 +84,7 @@ No chat de uma IDE conectada via MCP: "Build the latest changes into an APK, ins
 - Mantido por: Google, time Pixel Test Engineering (PTE) Fusion.
 - Conceitos: [Navegação web agêntica](../../../concepts/navegacao-web-agentica.md) (mesmo padrão de observação→ação→nova observação, aplicado a UI mobile nativa em vez de browser), [Model Context Protocol (MCP)](../../../concepts/model-context-protocol.md), [Agent harness](../../../concepts/agent-harness.md) (perfil Pro com Planner/Operator/Checker).
 - Cita como origem parcial: `mobile-use` (Minitap, Inc.), em `third_party/mobile_use`.
+- Comparável a: [lymvista/DeskDive](../lymvista/deskdive.md) — mesmo padrão de controle de GUI por agente via MCP, mas para desktop (Linux/macOS/Windows) em vez de Android.
 
 ## Perguntas abertas
 

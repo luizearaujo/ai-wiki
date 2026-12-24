@@ -961,3 +961,14 @@
 - Atualizados `entities/kalil0321.md`, `concepts/engenharia-reversa-agentica.md`, `index.md` e `categorias.md` (resumos e datas).
 - Estrelas 1.940 → 8.639 e forks 210 → 858 entre 2026-10-26 e 2026-12-24.
 - Somente o `README.md` foi lido.
+
+## [2026-12-24] ingest | anshpay/simbox, lymvista/DeskDive, petergyang/video-explainer
+- Triagem apresentada antes da ingestão (regra 13: três repositórios na mesma mensagem); todos os três confirmados pelo usuário.
+- Criada `repos/github.com/anshpay/simbox.md` a partir do README no commit `a899e7098e8c3fa84e5801e71cde467ba0b1e273`, sem clonar o repositório. Criada `entities/anshpay.md`.
+- Criada `repos/github.com/lymvista/deskdive.md` a partir do README no commit `0baa3fe55e14b1707b11973ef3cca96ea41c6b5a`, sem clonar o repositório. Criada `entities/lymvista.md`.
+- Criada `repos/github.com/petergyang/video-explainer.md` a partir do README no commit `be2f729161585be2482f6a5699e8cfb47da3daeb`, sem clonar o repositório. Atualizada `entities/petergyang.md` (autor também desta skill).
+- `anshpay/simbox` e `lymvista/DeskDive` adicionados a "Engenharia e interfaces agent-first" em `categorias.md`, com link cruzado entre si e com `google/artemis` (automação de GUI por agente, desktop vs. Android); `petergyang/video-explainer` adicionado a "Geração de mídia e artefatos HTML" e ao conceito `producao-de-video-agentica.md`, com link cruzado para `heygen-com/hyperframes` (renderizador).
+- Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas); `google/artemis.md` e `heygen-com/hyperframes.md` tiveram a seção Relações e a data `updated` atualizadas pelos novos links cruzados.
+- README do simbox avisa explicitamente sobre risco contratual de rodar macOS fora de hardware Apple, e que a licença MIT cobre só o código, não nome/marca; sinalizado nas Limitações da página. README do DeskDive declara dupla licença MIT/Apache-2.0, mas a API do GitHub só detecta Apache-2.0; divergência registrada.
+- Não lidos: código-fonte, `docs/`, `CHANGELOG.md`/`ARCHITECTURE.md`/`NOTICE.md` (simbox); `docs/architecture.md`, `docs/benchmarks.md`, código Rust (DeskDive); `SKILL.md`, `reference.md`, `eval.md`, scripts (video-explainer). Números de desempenho de todos os três vêm só do respectivo README, sem verificação independente.
+- Todos os três repositórios são muito recentes: simbox criado em 2026-12-08, DeskDive em 2026-12-15, video-explainer em 2026-11-15.

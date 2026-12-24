@@ -334,6 +334,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [heygen-com/hyperframes](repos/github.com/heygen-com/hyperframes.md) — composição em HTML puro com timing por atributos, animação seekable e render determinístico em Chrome headless + FFmpeg; 21 skills para agentes.
 - [myshell-ai/OpenVoice](repos/github.com/myshell-ai/openvoice.md) — modelo de clonagem instantânea de voz, zero-shot e cross-lingual, com controle de estilo.
 - [oso95/scroll-world](repos/github.com/oso95/scroll-world.md) — landing page de voo contínuo gerada por IA (imagem + vídeo), conduzida por scroll, com motor de scrub em JS puro e HTML autocontido; fork registrado em ChecheChat/scroll-world.
+- [petergyang/video-explainer](repos/github.com/petergyang/video-explainer.md) — skill `/video-explainer` que gera vídeo explicativo curto (Motion, Illustrated ou 3D) com roteiro, voiceover, legendas, QA automatizado e página de revisão; renderiza com HyperFrames.
 - [remotion-dev/skills](repos/github.com/remotion-dev/skills.md) — skills oficiais do Remotion, framework de vídeo programático em React usado como provedor de renderização pelo OpenMontage.
 - [tt-a1i/archify](repos/github.com/tt-a1i/archify.md) — Skill e CLI zero-dependency que converte ideia, plano ou repositório em diagrama interativo autocontido em HTML, com dez tipos, JSON IR tipado e validação antes da entrega.
 
@@ -355,6 +356,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [HeyGen](entities/heygen.md)
 - [MyShell (myshell-ai)](entities/myshell-ai.md)
 - [oso95](entities/oso95.md)
+- [Peter Yang (petergyang)](entities/petergyang.md)
 - [Remotion (remotion-dev)](entities/remotion-dev.md)
 - [tt-a1i](entities/tt-a1i.md)
 - [zarazhangrui](entities/zarazhangrui.md)
@@ -582,11 +584,13 @@ tags: [navegacao, categorias, indice-tematico]
 
 **Repositórios**
 - [addyosmani/agent-skills](repos/github.com/addyosmani/agent-skills.md) — Pacote de 25 skills de engenharia de produção que codifica spec, plano, build, teste, revisão e lançamento como workflows com gates de verificação para agentes.
+- [anshpay/simbox](repos/github.com/anshpay/simbox.md) — servidor MCP com 19 ferramentas de snapshot/fork/injeção de falha/diff/verificação para agentes reproduzirem e corrigirem bugs, mais CLI de simuladores Apple/Android sem Mac; README alerta sobre risco contratual de rodar macOS fora de hardware Apple.
 - [dietrichgebert/ponytail](repos/github.com/dietrichgebert/ponytail.md) — Skill e plugin que faz o agente escrever só o código necessário — escada YAGNI em sete degraus, revisão e auditoria de risco, testes preservados e painel de custo e tokens no Claude Code.
 - [jo-inc/camofox-browser](repos/github.com/jo-inc/camofox-browser.md) — servidor REST de browser com snapshots de acessibilidade, refs estáveis, sessões isoladas e importação de cookies; anti-detecção declarada.
 - [vercel-labs/agent-browser](repos/github.com/vercel-labs/agent-browser.md) — CLI Rust nativa que controla o Chrome via CDP sem Node.js/Playwright, com snapshots de acessibilidade estáveis e servidor MCP.
 - [browser-use/browser-use](repos/github.com/browser-use/browser-use.md) — biblioteca/CLI/API open source com a classe `Agent`, modelo próprio BU2 para automação de navegador, navegador em nuvem com stealth e toolset oficial de 31 ações para o SDK da Anthropic.
 - [google/artemis](repos/github.com/google/artemis.md) — automação Android via linguagem natural, com servidor MCP nativo, perfis Flash (reativo) e Pro (planejamento multiagente com verificação) e 99%+ no benchmark AndroidWorld.
+- [lymvista/DeskDive](repos/github.com/lymvista/deskdive.md) — controle de desktop nativo em Rust (Linux/macOS/Windows) para qualquer modelo via MCP/ACP, com confirmação local que chamadas MCP externas não conseguem aprovar; alternativa open source ao OpenAI Skydive.
 - [google/elephant-goldfish-model](repos/github.com/google/elephant-goldfish-model.md) — plugin de spec-driven development com sete skills; Elephant (contexto profundo) rascunha o design; Goldfish (contexto limpo) o revisa; requer subagentes frescos para garantir perspectiva genuína.
 - [JuliusBrussee/caveman](repos/github.com/juliusbrussee/caveman.md) — Skill e proxy que reduzem tokens de entrada e saída comprimindo a linguagem e o contexto, com roteamento de modelo, blocks reutilizáveis e compressão de logs, JSON e páginas.
 - [mattpocock/skills](repos/github.com/mattpocock/skills.md) — Coleção de skills pequenas e compostas para engenharia com agentes — grilling, domínio compartilhado, TDD, design de módulos e produtividade — instaláveis em Claude Code, Codex, Copilot, Gemini CLI e outros.
@@ -614,12 +618,14 @@ tags: [navegacao, categorias, indice-tematico]
 
 **Entidades**
 - [Alexander Galea (zazencodes)](entities/zazencodes.md)
+- [Ansh (anshpay)](entities/anshpay.md)
 - [Browser Use](entities/browser-use.md)
 - [DietrichGebert](entities/dietrichgebert.md)
 - [Google](entities/google.md)
 - [Google Labs Code](entities/google-labs-code.md)
 - [jo-inc](entities/jo-inc.md)
 - [Julius Brussee (juliusbrussee)](entities/juliusbrussee.md)
+- [lymvista](entities/lymvista.md)
 - [Matt Pocock (mattpocock)](entities/mattpocock.md)
 - [Vercel Labs (vercel-labs)](entities/vercel-labs.md)
 - [Virgilio Junior (virgiliojr94)](entities/virgiliojr94.md)
