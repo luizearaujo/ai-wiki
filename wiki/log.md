@@ -953,3 +953,11 @@
 - Atualizados `index.md`, `categorias.md` (repositório e entidade em "Inferência local e runtime de modelos") e `README.md`.
 - Números de desempenho e auditoria do README marcados como não verificados por fonte independente.
 - Somente o `README.md` foi lido.
+
+## [2026-12-24] ingest | kalil0321/reverse-api-engineer (reingestão)
+- Repositório já existia na wiki (ingestão original em 2026-10-26, commit `b9337039bb68aeb59e652aca00ce42d241d33211`). Reescrita `repos/github.com/kalil0321/reverse-api-engineer.md` a partir do README no novo commit `2fdabfae9fa7bd3ac85d8f502f8a91ac22ffc639`, sem clonar o repositório.
+- Mudanças registradas desde a ingestão anterior: `chrome-mcp` passou a ser o provedor de agente padrão em configs novas (era `auto`); novos SDKs `hermes`, `agy` e `antigravity`; modo de execução isolada local via Ollama para sites com dados sensíveis; geração opcional de CLI e servidor MCP a partir do cliente; distribuição como skill de agente de código (`npx skills add kalil0321/reverse-api-engineer`); interface desktop (RAE Desktop); isolamento das sessões Claude de configurações pessoais por padrão; aviso de incompatibilidade da dependência `cryptography` com Intel macOS e Windows 32-bit.
+- A tabela de comparação com `littledivy/mimic` e `D4Vinci/Scrapling` não está mais no README atual; mantida na página como registro editorial da wiki, sinalizada como tal.
+- Atualizados `entities/kalil0321.md`, `concepts/engenharia-reversa-agentica.md`, `index.md` e `categorias.md` (resumos e datas).
+- Estrelas 1.940 → 8.639 e forks 210 → 858 entre 2026-10-26 e 2026-12-24.
+- Somente o `README.md` foi lido.

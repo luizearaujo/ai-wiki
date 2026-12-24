@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-17 (1 repositório: alesha-pro/llm.asm; 1 entidade: alesha-pro)
+> Última atualização: 2026-12-24 (reingestão: kalil0321/reverse-api-engineer)
 
 ## Repositórios
 
@@ -65,7 +65,7 @@
 - [JuliusBrussee/caveman](repos/github.com/juliusbrussee/caveman.md) — Skill e proxy que reduzem tokens de entrada e saída comprimindo a linguagem e o contexto, com roteamento de modelo, blocks reutilizáveis e compressão de logs, JSON e páginas.
 - [JustAResearcher/gpu-unlock-ada](repos/github.com/justaresearcher/gpu-unlock-ada.md) — fork do gpu-unlock que estende o desbloqueio de tensor cores à RTX 4090 e a uma lista crescente de GPUs Ada Lovelace experimentais, com opt-in por chip.
 - [JustVugg/colibri](repos/github.com/justvugg/colibri.md) — motor de inferência em C puro para MoE: parte densa na RAM, experts roteados lidos do disco, tiers opcionais de GPU e servidor compatível com OpenAI, Anthropic e MCP.
-- [kalil0321/reverse-api-engineer](repos/github.com/kalil0321/reverse-api-engineer.md) — CLI Python que captura tráfego HTTP de qualquer site via HAR (manual ou agente: Playwright MCP, Chrome MCP, Vercel agent-browser) e gera clientes tipados em 10 linguagens com Claude, Codex, Cursor ou OpenCode.
+- [kalil0321/reverse-api-engineer](repos/github.com/kalil0321/reverse-api-engineer.md) — CLI Python que captura tráfego HTTP de qualquer site via HAR (manual ou agente: Chrome MCP, Playwright MCP, Vercel agent-browser) e gera clientes tipados em 10 linguagens, com múltiplos SDKs de agente e um modo totalmente local para sites sensíveis.
 - [langflow-ai/langflow](repos/github.com/langflow-ai/langflow.md) — plataforma visual para construir e implantar agentes e workflows de IA, publicáveis como API ou servidor MCP.
 - [langgenius/dify](repos/github.com/langgenius/dify.md) — plataforma open source de aplicações LLM com workflow, RAG, agentes autônomos com sandbox, LLMOps e marketplace de ferramentas.
 - [Leonxlnx/taste-skill](repos/github.com/leonxlnx/taste-skill.md) — Família de Agent Skills anti-slop que sorteia direção de arte, usa imagens reais creditadas e inspeciona a página em navegador; a skill padrão também cobre dashboards e telas de app.

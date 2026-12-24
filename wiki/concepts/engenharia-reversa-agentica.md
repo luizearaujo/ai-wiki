@@ -3,7 +3,7 @@ type: concept
 aliases: [agentic reverse engineering, reverse engineering with agents, RE agêntica]
 status: draft
 created: 2026-10-17
-updated: 2026-10-26
+updated: 2026-12-24
 tags: [agentes, engenharia-reversa, ferramentas]
 ---
 
@@ -29,7 +29,7 @@ A diferença em relação a um chatbot com acesso a código é o ciclo fechado: 
 ## Onde aparece
 
 - [morluto/rea](../repos/github.com/morluto/rea.md) — implementa esse padrão como um servidor MCP + CLI para binários e aplicações (estático + runtime). Exemplos publicados incluem a reconstrução de um cálculo de áudio do DX-Ball, o rastreamento da ponte de clipboard do Electron no Notion e a recuperação de um cálculo de bullet-ring do TH04 em DOS. O REA também documenta o lado epistemológico do padrão: ferramentas retornam cobertura, limitações e desconhecidos.
-- [kalil0321/reverse-api-engineer](../repos/github.com/kalil0321/reverse-api-engineer.md) — aplica o padrão especificamente à camada de rede de websites: um agente (ou o usuário) navega no site, o tráfego HTTP é capturado em HAR, e um LLM gera um cliente tipado em até 10 linguagens. Distingue-se do REA por focar em APIs web (não binários), por produzir código de cliente (não apenas análise), e por integrar diretamente com Claude Code, Codex, Cursor e OpenCode.
+- [kalil0321/reverse-api-engineer](../repos/github.com/kalil0321/reverse-api-engineer.md) — aplica o padrão especificamente à camada de rede de websites: um agente (ou o usuário) navega no site, o tráfego HTTP é capturado em HAR, e um LLM gera um cliente tipado em até 10 linguagens. Distingue-se do REA por focar em APIs web (não binários), por produzir código de cliente (não apenas análise), e por integrar com múltiplos SDKs de agente (Claude, OpenCode, Codex, Cursor, Copilot, Hermes, Antigravity); desde a reingestão de 2026-12-24 também oferece um modo totalmente local (Ollama) para capturas com dados sensíveis.
 - [littledivy/mimic](../repos/github.com/littledivy/mimic.md) — abordagem anterior ao mesmo problema, mas voltada a apps iOS/web via mitmproxy: captura sessões autenticadas e usa Claude para gerar um cliente Python chamável como biblioteca. Menos modos de operação, mas cobre interceptação de HTTPS em apps móveis que não têm DevTools acessível.
 
 ## Trade-offs
@@ -54,3 +54,4 @@ A diferença em relação a um chatbot com acesso a código é o ciclo fechado: 
 ## Fontes
 
 - [morluto/rea](../repos/github.com/morluto/rea.md) — `README.md`, `AGENTS.md`, `docs/cli.md`, `docs/tool-design.md`, `docs/roadmap.md` e `.agents/skills/reverse-engineer-anything/SKILL.md` (commit `09de00b4108a5d738ebe56903e0110ef63820aca`, consultado em 2026-10-17).
+- [kalil0321/reverse-api-engineer](../repos/github.com/kalil0321/reverse-api-engineer.md) — README no commit `2fdabfae9fa7bd3ac85d8f502f8a91ac22ffc639` (consultado em 2026-12-24).
