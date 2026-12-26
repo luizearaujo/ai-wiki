@@ -972,3 +972,13 @@
 - README do simbox avisa explicitamente sobre risco contratual de rodar macOS fora de hardware Apple, e que a licença MIT cobre só o código, não nome/marca; sinalizado nas Limitações da página. README do DeskDive declara dupla licença MIT/Apache-2.0, mas a API do GitHub só detecta Apache-2.0; divergência registrada.
 - Não lidos: código-fonte, `docs/`, `CHANGELOG.md`/`ARCHITECTURE.md`/`NOTICE.md` (simbox); `docs/architecture.md`, `docs/benchmarks.md`, código Rust (DeskDive); `SKILL.md`, `reference.md`, `eval.md`, scripts (video-explainer). Números de desempenho de todos os três vêm só do respectivo README, sem verificação independente.
 - Todos os três repositórios são muito recentes: simbox criado em 2026-12-08, DeskDive em 2026-12-15, video-explainer em 2026-11-15.
+
+## [2026-12-26] ingest | LoyalAI/loyal-6gb
+- Primeira ingestão de um repositório fora do `github.com`: fonte é a página de modelo no Hugging Face (`huggingface.co/LoyalAI/loyal-6gb`), tratada como repositório conforme o schema (a página funciona como README + metadados).
+- HEAD resolvido via `git ls-remote` no commit `5a1e0aadca6e25468146e0ef18e1f191102de693`; apenas a model card (README) foi lida, sem baixar pesos, patch do llama.cpp ou `SHA256SUMS`.
+- Criada `repos/huggingface.co/loyalai/loyal-6gb.md` e `entities/loyalai.md`.
+- Link cruzado bidirecional com `PrismML-Eng/Bonsai-demo` (mesma base Qwen3.8-27B, mesma técnica de pesos ternários, mesma dependência de fork/patch do llama.cpp; o README do Loyal 6GB usa a Bonsai 2.5 27B como baseline de benchmark). Adicionado também ao conceito `llms-compactos-on-device.md`.
+- Repositório adicionado à categoria "Inferência local e runtime de modelos" em `categorias.md`; `bonsai-demo.md` e `llms-compactos-on-device.md` tiveram a data `updated` atualizada pelos novos links.
+- Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
+- Benchmarks comparativos (IFEval, IFBench, τ²-bench, BFCL v3/v4, τ³-bench) vêm só da página da LoyalAI, sem auditoria independente; sinalizado nas Limitações da página, mesmo padrão já aplicado ao Bonsai-demo.
+- Modelo descrito pela própria página como "primeiro checkpoint", ainda em treinamento.

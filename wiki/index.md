@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-24 (3 repositórios: anshpay/simbox, lymvista/DeskDive, petergyang/video-explainer; 2 entidades: anshpay, lymvista)
+> Última atualização: 2026-12-26 (1 repositório: LoyalAI/loyal-6gb; 1 entidade: LoyalAI)
 
 ## Repositórios
 
@@ -73,6 +73,7 @@
 - [lfnovo/open-notebook](repos/github.com/lfnovo/open-notebook.md) — alternativa self-hosted ao Notebook LM, com mais de 20 provedores de modelo, busca full-text/vetorial e geração de podcast multi-falante.
 - [LibreChat-AI/LibreChat](repos/github.com/librechat-ai/librechat.md) — plataforma self-hosted de chat com IA que unifica todos os grandes provedores, com Agentes, MCP, Skills, Code Interpreter e Artifacts; antes `danny-avila/LibreChat`.
 - [littledivy/mimic](repos/github.com/littledivy/mimic.md) — captura tráfego de app iOS/web via mitmproxy, extrai auth e usa Claude para gerar um cliente Python chamável como biblioteca.
+- [LoyalAI/loyal-6gb](repos/huggingface.co/loyalai/loyal-6gb.md) — checkpoint de 27B parâmetros com pesos ternários em um GGUF único de 6,16 GB, para assistente pessoal local, com runtime llama.cpp em fork/patch próprio.
 - [lymvista/DeskDive](repos/github.com/lymvista/deskdive.md) — controle de desktop nativo em Rust para Linux/macOS/Windows, com qualquer modelo via MCP/ACP e confirmação local que chamadas MCP externas não conseguem aprovar.
 - [MadsLorentzen/ai-job-search](repos/github.com/madslorentzen/ai-job-search.md) — framework de candidatura a emprego sobre Claude Code: avaliação de vaga, redação de CV/carta em LaTeX, revisão drafter-reviewer e preparo de entrevista.
 - [MakazhanAlpamys/Soup](repos/github.com/makazhanalpamys/soup.md) — CLI Python que fine-tuna qualquer modelo do HuggingFace a partir de um único YAML, com layer streaming para treinar modelos 8B em GPUs laptop de 4 GB de VRAM.
@@ -290,6 +291,7 @@
 - [Leon Lin (leonxlnx)](entities/leonxlnx.md) — autor do pacote `taste-skill`, com 16 skills de direção de arte, redesign e geração de imagens.
 - [LibreChat AI (LibreChat-AI)](entities/librechat-ai.md) — organização que hoje mantém o LibreChat, antes na conta pessoal de Danny Avila.
 - [littledivy](entities/littledivy.md) — autor do mimic, ferramenta de captura de tráfego e geração de cliente Python via Claude.
+- [LoyalAI](entities/loyalai.md) — organização por trás do assistente Loyal e do checkpoint aberto loyal-6gb.
 - [Luis Novo (lfnovo)](entities/lfnovo.md) — autor do Open Notebook, alternativa self-hosted ao Notebook LM, e da biblioteca Esperanto.
 - [lymvista](entities/lymvista.md) — autor do DeskDive, alternativa nativa em Rust ao OpenAI Skydive para controle de desktop por agentes.
 - [Mads Lorentzen (MadsLorentzen)](entities/madslorentzen.md) — geofísico autor do ai-job-search, framework de candidatura a emprego sobre Claude Code.

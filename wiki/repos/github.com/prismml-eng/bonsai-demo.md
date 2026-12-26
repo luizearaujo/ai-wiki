@@ -10,7 +10,7 @@ language: Shell
 status: active
 created: 2026-10-24
 ingested: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-26
 tags: [llms-compactos-on-device, agent-skills, mcp]
 ---
 
@@ -79,6 +79,7 @@ Parâmetros de geração recomendados para o 27B em modo thinking: `temperature=
 - Mantido por: PrismML (PrismML-Eng no GitHub; pesos publicados em `prism-ml` no Hugging Face).
 - Conceitos: [LLMs compactos on-device](../../../concepts/llms-compactos-on-device.md) — quantização extrema (ternária/1-bit) como variante mais agressiva do padrão GGUF/MLX já documentado via MiniCPM; [Model Context Protocol (MCP)](../../../concepts/model-context-protocol.md) — cliente MCP embutido na UI de chat.
 - Depende de: [open-webui/open-webui](../open-webui/open-webui.md) (integração opcional para a demo agêntica completa), fork próprio do llama.cpp (`PrismML-Eng/llama.cpp`).
+- Comparável a: [LoyalAI/loyal-6gb](../../huggingface.co/loyalai/loyal-6gb.md) — mesmo princípio (base Qwen3.8-27B, pesos ternários ~1,75 bit/peso, fork/patch próprio do llama.cpp); o README do Loyal 6GB usa a "Bonsai 2.5 27B" como baseline direto de benchmark.
 
 ## Perguntas abertas
 

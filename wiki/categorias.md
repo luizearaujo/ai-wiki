@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-12-24
+updated: 2026-12-26
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -534,6 +534,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [FareedKhan-dev/kimi-k3-in-c](repos/github.com/fareedkhan-dev/kimi-k3-in-c.md) — runtime em C99 puro que executa o Kimi K3 (2,78T parâmetros) com 8 GB de RAM e sem GPU, via streaming de experts do disco, quantização MXFP4 e atenção recorrente KDA/MLA.
 - [JustAResearcher/gpu-unlock-ada](repos/github.com/justaresearcher/gpu-unlock-ada.md) — fork do gpu-unlock que estende o desbloqueio de tensor cores a RTX 4090 e GPUs Ada Lovelace experimentais (AD102–AD107, incluindo variantes de notebook), com opt-in por chip.
 - [JustVugg/colibri](repos/github.com/justvugg/colibri.md) — motor em C puro para MoE com experts transmitidos do disco, tiers opcionais de Vulkan/CUDA/Metal, servidor compatível com OpenAI/Anthropic e modo de decisão System One.
+- [LoyalAI/loyal-6gb](repos/huggingface.co/loyalai/loyal-6gb.md) — checkpoint de 27B parâmetros (base Qwen3.8-27B) com pesos ternários em um GGUF único de 6,16 GB, para assistente pessoal local via llama.cpp em fork/patch próprio.
 - [MakazhanAlpamys/Soup](repos/github.com/makazhanalpamys/soup.md) — CLI Python de fine-tuning com layer streaming (BETA): treina modelos 8B em GPUs laptop de 4 GB via streaming de camadas congeladas da RAM para a GPU uma de cada vez; também serve modelos via API OpenAI-compatible.
 - [OpenBMB/MiniCPM](repos/github.com/openbmb/minicpm.md) — família de LLMs compactos para dispositivos, com MiniCPM5 denso, SALA híbrido para 1M+ tokens, MiniCPM4/4.1 com atenção esparsa treinável e cookbooks de deploy/fine-tune.
 - [PrismML-Eng/Bonsai-demo](repos/github.com/prismml-eng/bonsai-demo.md) — demo para rodar localmente a família Bonsai 2 (2B–27B), com pesos ternários (~1,75 bit/peso), visão, tool calling e cliente MCP.
@@ -554,6 +555,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Edge0-AI](entities/edge0-ai.md)
 - [FareedKhan-dev (Fareed Khan)](entities/fareedkhan-dev.md)
 - [JustAResearcher (Tim)](entities/justaresearcher.md)
+- [LoyalAI](entities/loyalai.md)
 - [MakazhanAlpamys (Alpamys Makazhan)](entities/makazhanalpamys.md)
 - [OpenBMB](entities/openbmb.md)
 - [PrismML](entities/prismml.md)
