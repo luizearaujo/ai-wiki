@@ -982,3 +982,12 @@
 - Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
 - Benchmarks comparativos (IFEval, IFBench, τ²-bench, BFCL v3/v4, τ³-bench) vêm só da página da LoyalAI, sem auditoria independente; sinalizado nas Limitações da página, mesmo padrão já aplicado ao Bonsai-demo.
 - Modelo descrito pela própria página como "primeiro checkpoint", ainda em treinamento.
+
+## [2026-12-28] ingest | nvdriver/nvdriver
+- HEAD resolvido via `git ls-remote` no commit `778c4ea838021fd9bd080839a2bed1051fd7ec3b`; apenas o `README.md` foi lido, sem clonar o repositório nem ler `AGENTS.md`, `CONTRIBUTING.md`, `docs/*` ou código-fonte.
+- Criada `repos/github.com/nvdriver/nvdriver.md` e `entities/nvdriver.md`.
+- Repositório adicionado à categoria "Inferência local e runtime de modelos" em `categorias.md`, por ser infraestrutura de driver que viabiliza CUDA/PyTorch/cuDNN/NCCL/llama.cpp localmente.
+- Link cruzado bidirecional com `Zagitta/gpu-unlock` e `JustAResearcher/gpu-unlock-ada`: o README do `nvdriver` credita explicitamente os dois pela pesquisa de desbloqueio de tensor cores (Speed-Select SS0/SS1) em Ada Lovelace, incorporada como parte de um driver completo. Ambas as páginas tiveram a data `updated` e a seção Relações atualizadas.
+- Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
+- Sinalizado nas Limitações: o README não declara a licença do projeto em seu corpo (licença MIT vem só da API do GitHub); o README avisa explicitamente sobre risco de travar a máquina ou inutilizar a GPU em bring-up malsucedido, e que `AUTOLOAD=1` liga auto-tuning arriscado por padrão a menos que `AUTO_TUNE=0` seja passado.
+- Repositório muito recente (criado em 2026-11-27) com crescimento rápido (10.610 estrelas em ~1 mês); a organização GitHub mantenedora (`nvdriver`, criada em 2026-12-04) é mais nova que o próprio repositório, registrado como pergunta aberta.

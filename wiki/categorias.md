@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -536,6 +536,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [JustVugg/colibri](repos/github.com/justvugg/colibri.md) — motor em C puro para MoE com experts transmitidos do disco, tiers opcionais de Vulkan/CUDA/Metal, servidor compatível com OpenAI/Anthropic e modo de decisão System One.
 - [LoyalAI/loyal-6gb](repos/huggingface.co/loyalai/loyal-6gb.md) — checkpoint de 27B parâmetros (base Qwen3.8-27B) com pesos ternários em um GGUF único de 6,16 GB, para assistente pessoal local via llama.cpp em fork/patch próprio.
 - [MakazhanAlpamys/Soup](repos/github.com/makazhanalpamys/soup.md) — CLI Python de fine-tuning com layer streaming (BETA): treina modelos 8B em GPUs laptop de 4 GB via streaming de camadas congeladas da RAM para a GPU uma de cada vez; também serve modelos via API OpenAI-compatible.
+- [nvdriver/nvdriver](repos/github.com/nvdriver/nvdriver.md) — driver de kernel Linux clean-room em Rust, substituto drop-in do driver proprietário da NVIDIA (Maxwell a Rubin), mantendo intacto o userspace CUDA/Vulkan/PyTorch/NCCL/llama.cpp e removendo travas de software.
 - [OpenBMB/MiniCPM](repos/github.com/openbmb/minicpm.md) — família de LLMs compactos para dispositivos, com MiniCPM5 denso, SALA híbrido para 1M+ tokens, MiniCPM4/4.1 com atenção esparsa treinável e cookbooks de deploy/fine-tune.
 - [PrismML-Eng/Bonsai-demo](repos/github.com/prismml-eng/bonsai-demo.md) — demo para rodar localmente a família Bonsai 2 (2B–27B), com pesos ternários (~1,75 bit/peso), visão, tool calling e cliente MCP.
 - [unslothai/unsloth](repos/github.com/unslothai/unsloth.md) — app desktop, UI web e biblioteca para treinar e rodar LLMs, diffusion, embedding e áudio localmente, com fine-tuning 2× mais rápido e 70% menos VRAM alegados pelo projeto.
@@ -557,6 +558,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [JustAResearcher (Tim)](entities/justaresearcher.md)
 - [LoyalAI](entities/loyalai.md)
 - [MakazhanAlpamys (Alpamys Makazhan)](entities/makazhanalpamys.md)
+- [nvdriver](entities/nvdriver.md)
 - [OpenBMB](entities/openbmb.md)
 - [PrismML](entities/prismml.md)
 - [Unsloth AI (unslothai)](entities/unslothai.md)

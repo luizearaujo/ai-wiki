@@ -10,7 +10,7 @@ language: C
 status: active
 created: 2026-10-27
 ingested: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-28
 tags: [gpu, tensor-cores, kernel-module, inferencia-local, treinamento-local, linux, geforce, nvidia, ada-lovelace, rtx-40]
 ---
 
@@ -80,6 +80,7 @@ Exemplos derivados do README; não são instruções oficiais além do que ele p
 - Repositório-base: [Zagitta/gpu-unlock](../zagitta/gpu-unlock.md) — este fork deriva o módulo Linux, geração de firmware e empacotamento de boot diretamente dele, adicionando o payload Ada.
 - Conceitos: nenhum conceito dedicado nesta wiki cobre "cap de hardware por segmentação de mercado" ou "unlock de tensor cores"; a página fica na categoria [Inferência local e runtime de modelos](../../../categorias.md#inferência-local-e-runtime-de-modelos).
 - Alternativas citadas no README: [goldlionren/gpu-unlock-4080s](https://github.com/Goldlionren/gpu-unlock-4080s) (medição de FP8 em RTX 4080 SUPER) e [A-XIANGQAQ/rtx4070tis-ad103-tensor-unlock](https://github.com/A-XIANGQAQ/rtx4070tis-ad103-tensor-unlock), citados como fontes de dados cruzados, não como projetos documentados nesta wiki.
+- Creditado por: [nvdriver/nvdriver](../nvdriver/nvdriver.md) — driver de kernel completo que cita este repositório como fonte de pesquisa para o desbloqueio de tensor cores em Ada Lovelace.
 
 ## Perguntas abertas
 

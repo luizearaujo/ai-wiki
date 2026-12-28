@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-26 (1 repositório: LoyalAI/loyal-6gb; 1 entidade: LoyalAI)
+> Última atualização: 2026-12-28 (1 repositório: nvdriver/nvdriver; 1 entidade: nvdriver)
 
 ## Repositórios
 
@@ -86,6 +86,7 @@
 - [mvanhorn/last30days-skill](repos/github.com/mvanhorn/last30days-skill.md) — skill `/last30days`: pesquisa Reddit, X, YouTube, TikTok, Hacker News, Polymarket e GitHub em paralelo, sintetizando um brief ranqueado por engajamento real.
 - [myshell-ai/OpenVoice](repos/github.com/myshell-ai/openvoice.md) — modelo de clonagem instantânea de voz zero-shot e cross-lingual, com controle de estilo; MIT desde a V2.
 - [nextlevelbuilder/ui-ux-pro-max-skill](repos/github.com/nextlevelbuilder/ui-ux-pro-max-skill.md) — Skill, motor de busca em Python e CLI que geram design systems para UI/UX a partir de catálogos de estilos, paletas, tipografia, UX e 22 stacks, com persistência em MASTER.md.
+- [nvdriver/nvdriver](repos/github.com/nvdriver/nvdriver.md) — driver de kernel Linux clean-room em Rust que substitui o driver proprietário da NVIDIA (Maxwell a Rubin), mantendo userspace CUDA/Vulkan/PyTorch intacto e sem travas de software.
 - [NVIDIA-NeMo/Nemotron](repos/github.com/nvidia-nemo/nemotron.md) — hub de receitas de treinamento e cookbooks de uso para a família Nemotron, incluindo o Nemotron 3 Ultra (550B/55B, híbrido Mamba-Attention MoE, contexto de 1M).
 - [obra/superpowers](repos/github.com/obra/superpowers.md) — metodologia de desenvolvimento com skills compostas que disparam automaticamente — design, plano, TDD por subagentes e revisão — em mais de uma dezena de harnesses de agente.
 - [open-gsd/gsd-core](repos/github.com/open-gsd/gsd-core.md) — "Git. Ship. Done": framework de engenharia de contexto e spec-driven development que conduz agentes de código por um loop de cinco fases com subagentes de contexto limpo; sucessor de glittercowboy/get-shit-done.
@@ -305,6 +306,7 @@
 - [multica-ai](entities/multica-ai.md) — organização por trás do Multica e do repositório de diretrizes `andrej-karpathy-skills`.
 - [MyShell (myshell-ai)](entities/myshell-ai.md) — organização americana mantenedora do OpenVoice, modelo de clonagem de voz.
 - [Next Level Builder](entities/nextlevelbuilder.md) — organização autora da skill UI/UX Pro Max, base pesquisável de design para agentes.
+- [nvdriver](entities/nvdriver.md) — organização mantenedora do driver de kernel Linux open-source em Rust para GPUs NVIDIA.
 - [NVIDIA](entities/nvidia.md) — nesta wiki, documentada pela organização NVIDIA-NeMo, mantenedora do Nemotron, hub de receitas de treinamento para a família aberta de modelos Nemotron.
 - [Obsidian](entities/obsidian.md) — app de notas pessoais em Markdown local, com links bidirecionais e grafo visual; destino da exportação de grafos de conhecimento do Graphify.
 - [Open GSD (open-gsd)](entities/open-gsd.md) — organização mantenedora do GSD Core, framework de engenharia de contexto e spec-driven development para agentes de código.
