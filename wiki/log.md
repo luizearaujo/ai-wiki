@@ -991,3 +991,13 @@
 - Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
 - Sinalizado nas Limitações: o README não declara a licença do projeto em seu corpo (licença MIT vem só da API do GitHub); o README avisa explicitamente sobre risco de travar a máquina ou inutilizar a GPU em bring-up malsucedido, e que `AUTOLOAD=1` liga auto-tuning arriscado por padrão a menos que `AUTO_TUNE=0` seja passado.
 - Repositório muito recente (criado em 2026-11-27) com crescimento rápido (10.610 estrelas em ~1 mês); a organização GitHub mantenedora (`nvdriver`, criada em 2026-12-04) é mais nova que o próprio repositório, registrado como pergunta aberta.
+
+## [2026-12-30] ingest | pingdotgg/t3code
+- Repositório já era conhecido da wiki (citado como dependência opcional, não ingerido, em `t3dotgg/tstack.md` e `entities/t3dotgg.md`), agora ingerido de fato.
+- HEAD resolvido via `git ls-remote` no commit `fb25a70d0cd0a9e3aaa36fc196e77288f325cac8`; apenas o `README.md` foi lido, sem clonar o repositório nem ler `docs/`, `CONTRIBUTING.md`, `TRADEMARK.md` ou código-fonte.
+- Criada `repos/github.com/pingdotgg/t3code.md` e `entities/pingdotgg.md`.
+- Atualizadas `repos/github.com/t3dotgg/tstack.md` e `entities/t3dotgg.md`: a referência "não ingerido nesta wiki" ao `pingdotgg/t3code` virou link real; `entities/t3dotgg.md` ganhou a relação CEO→Ping.gg.
+- Repositório adicionado à categoria "Harnesses e orquestração de agentes" em `categorias.md`. Link cruzado bidirecional com `OpenHands/OpenHands` e `vastsa/PI-Desktop` (mesma família de control center/workspace multi-agente); ambas as páginas tiveram a data `updated` e a seção Relações atualizadas.
+- Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
+- Sinalizado nas Limitações: a licença MIT cobre só o código; nome "T3 Code", wordmark, logos e ícones ficam fora da licença e reservados à T3 Tools, Inc., com aviso explícito do README sobre ação legal contra forks que se passem por oficiais — mesmo padrão já aplicado a `anshpay/simbox`.
+- Repositório com quase um ano (criado em 2026-02-08) e adoção grande (117.885 estrelas, 19.199 forks).

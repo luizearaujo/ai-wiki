@@ -10,7 +10,7 @@ language: Python
 status: active
 created: 2026-10-28
 ingested: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-30
 tags: [agent-skills, claude-code, codex, pull-request, revisao-de-codigo, github-cli]
 ---
 
@@ -82,7 +82,7 @@ Exemplos derivados do README; não são instruções oficiais além do que ele p
 
 - Mantido por: [Theo Browne (t3dotgg)](../../../entities/t3dotgg.md).
 - Conceitos: nenhum conceito dedicado nesta wiki cobre "revisão multi-modelo" ou "takeover de PR de agente"; a página fica listada na categoria [Skills, instruções e personalidades de agente](../../../categorias.md#skills-instruções-e-personalidades-de-agente).
-- Dependência opcional citada no README: `pingdotgg/t3code` (não ingerido nesta wiki).
+- Dependência opcional citada no README: [pingdotgg/t3code](../pingdotgg/t3code.md).
 
 ## Perguntas abertas
 

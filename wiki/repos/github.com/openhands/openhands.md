@@ -10,7 +10,7 @@ language: TypeScript
 status: active
 created: 2026-10-22
 ingested: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-30
 tags: [agentes, harness, automacao]
 ---
 
@@ -75,6 +75,7 @@ UI acessível em `http://localhost:8000` (ou `/canvas` na imagem Docker). Variá
 - Mantido por: [OpenHands](../../../entities/openhands.md) (antes All-Hands-AI).
 - Conceitos: [Agent harness](../../../concepts/agent-harness.md).
 - Alternativas: não concorre diretamente com os agentes que orquestra (Claude Code, Codex, Gemini CLI, Pi, OpenCode) — ele os integra como backends via ACP.
+- Comparável a: [pingdotgg/t3code](../pingdotgg/t3code.md) — mesmo papel de control center multi-backend via ACP, mas com foco em clientes desktop/web/mobile e aprovação remota pelo celular, em vez de self-hosting de um único produto.
 
 ## Perguntas abertas
 

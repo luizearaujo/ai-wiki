@@ -3,7 +3,7 @@ type: entity
 kind: person
 url: https://github.com/t3dotgg
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-30
 tags: [agent-skills, claude-code, codex]
 ---
 
@@ -21,12 +21,12 @@ t3dotgg é o perfil de Theo Browne no GitHub. É CEO da Ping.gg, segundo seu per
 
 ## Relevância no ecossistema
 
-Autor também associado ao T3 Stack (`create-t3-app`) e, segundo o README do `tstack`, ao projeto `pingdotgg/t3code`, usado como dependência opcional de algumas das skills (`delegate_task` para subagentes em outros provedores de modelo). Representa um padrão de skills pessoais "limpas para uso geral", com fallback explícito para ferramentas nativas quando a dependência (`T3 Code`) não está presente.
+Autor também associado ao T3 Stack (`create-t3-app`) e, segundo o README do `tstack`, ao [pingdotgg/t3code](../repos/github.com/pingdotgg/t3code.md), usado como dependência opcional de algumas das skills (`delegate_task` para subagentes em outros provedores de modelo). Theo Browne é CEO da [Ping.gg (pingdotgg)](pingdotgg.md), organização mantenedora do T3 Code. Representa um padrão de skills pessoais "limpas para uso geral", com fallback explícito para ferramentas nativas quando a dependência (`T3 Code`) não está presente.
 
 ## Relações
 
 - Mantém: [t3dotgg/tstack](../repos/github.com/t3dotgg/tstack.md).
-- Associado a: `pingdotgg/t3code` (citado como dependência opcional no README do `tstack`; repositório não ingerido nesta wiki).
+- CEO de: [Ping.gg (pingdotgg)](pingdotgg.md), organização mantenedora do [pingdotgg/t3code](../repos/github.com/pingdotgg/t3code.md), citado como dependência opcional no README do `tstack`.
 
 ## Fontes
 

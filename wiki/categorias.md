@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-12-28
+updated: 2026-12-30
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -70,6 +70,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [open-gsd/gsd-core](repos/github.com/open-gsd/gsd-core.md) — loop de cinco fases (Discuss, Plan, Execute, Verify, Ship) com subagentes de contexto limpo e estado persistente em `STATE.md`/`CONTEXT.md`, sobre Claude Code e outros runtimes.
 - [openai/codex-plugin-cc](repos/github.com/openai/codex-plugin-cc.md) — plugin oficial da OpenAI que traz review e delegação de tarefas ao Codex como slash commands dentro do Claude Code.
 - [OpenHands/OpenHands](repos/github.com/openhands/openhands.md) — Agent Canvas, control center self-hosted que conecta e automatiza múltiplos backends de agente (OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode) via ACP.
+- [pingdotgg/t3code](repos/github.com/pingdotgg/t3code.md) — control plane que roda Claude Code, Codex, OpenCode e outros agentes via ACP, com clientes desktop, web e mobile, troca de modelo no meio da thread e aprovação remota de passos.
 - [sodiumsun/agenttrail](repos/github.com/sodiumsun/agenttrail.md) — observabilidade local com vista Map (PLAN.md + mudanças de arquivo) e Kitchen (3D com chefs, tickets e pratos como metáfora de progresso do projeto).
 - [SynkraAI/aiox-core](repos/github.com/synkraai/aiox-core.md) — framework CLI-first com 12 agentes e fluxo PRD → histórias → execução.
 - [thedotmack/claude-mem](repos/github.com/thedotmack/claude-mem.md) — memória persistente para Claude Code: hooks de ciclo de vida, worker local e busca híbrida SQLite/Chroma em 3 camadas.
@@ -110,6 +111,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Open GSD (open-gsd)](entities/open-gsd.md)
 - [OpenAI (openai)](entities/openai.md)
 - [OpenHands](entities/openhands.md)
+- [Ping.gg (pingdotgg)](entities/pingdotgg.md)
 - [sodiumsun](entities/sodiumsun.md)
 - [SynkraAI](entities/synkraai.md)
 - [Trail (trailhq)](entities/trailhq.md)

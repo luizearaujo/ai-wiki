@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-28 (1 repositório: nvdriver/nvdriver; 1 entidade: nvdriver)
+> Última atualização: 2026-12-30 (1 repositório: pingdotgg/t3code; 1 entidade: Ping.gg (pingdotgg))
 
 ## Repositórios
 
@@ -100,6 +100,7 @@
 - [pbakaus/impeccable](repos/github.com/pbakaus/impeccable.md) — Linguagem de design para agentes de código com skill de 24 comandos, iteração visual no navegador e detector determinístico de 61 regras contra vícios do frontend gerado por IA.
 - [petergyang/no-ai-slop](repos/github.com/petergyang/no-ai-slop.md) — mais de 20 padrões de escrita por IA removidos preservando a voz do autor, com comando de detecção e modo satírico.
 - [petergyang/video-explainer](repos/github.com/petergyang/video-explainer.md) — skill `/video-explainer` que gera vídeo explicativo curto (Motion, Illustrated ou 3D) com roteiro, voiceover, legendas e página de revisão, renderizando com HyperFrames.
+- [pingdotgg/t3code](repos/github.com/pingdotgg/t3code.md) — control plane open-source que roda Claude Code, Codex, OpenCode e outros agentes via ACP, com clientes desktop, web e mobile e aprovação remota de passos.
 - [pizza-bot-app/pizza-bot](repos/github.com/pizza-bot-app/pizza-bot.md) — inbox local-first para trabalho de agentes de longa duração sobre DeepAgents/LangGraph, com filas Unread/Action, checkpoint, aprovações humanas e skills como subagentes; desenvolvido na Amazon.
 - [PrismML-Eng/Bonsai-demo](repos/github.com/prismml-eng/bonsai-demo.md) — demo para rodar localmente a família Bonsai 2 (2B–27B) com pesos ternários (~1,75 bit/peso) e 98,2% de retenção declarada frente ao FP16.
 - [remotion-dev/skills](repos/github.com/remotion-dev/skills.md) — doze skills oficiais do Remotion para criação, markup, render, mapas animados e legendas em projetos de vídeo programático.
@@ -320,6 +321,7 @@
 - [Palash Debnath (debpalash)](entities/debpalash.md) — criador do VoiceStudio e CTO da Yupcha, baseado na Índia.
 - [Paul Bakaus (pbakaus)](entities/pbakaus.md) — criador do Impeccable e, segundo a bio, do jQuery UI; tecnólogo criativo no Google.
 - [Peter Yang (petergyang)](entities/petergyang.md) — líder de produto e fundador da Behind the Craft, autor das skills No AI Slop e Video Explainer.
+- [Ping.gg (pingdotgg)](entities/pingdotgg.md) — organização (T3 Tools, Inc.) de Theo Browne, mantenedora do T3 Code.
 - [Pizza Bot (pizza-bot-app)](entities/pizza-bot-app.md) — organização que publica o Pizza Bot, inbox local-first para trabalho de agentes de IA, desenvolvido na Amazon.
 - [PrismML](entities/prismml.md) — empresa criadora da família Bonsai, modelos quantizados em ternário/1-bit para rodar LLMs de ~27B localmente.
 - [Remotion (remotion-dev)](entities/remotion-dev.md) — organização mantenedora do framework Remotion e das suas Agent Skills oficiais.

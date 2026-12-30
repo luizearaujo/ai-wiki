@@ -10,7 +10,7 @@ language: TypeScript
 status: active
 created: 2026-10-19
 ingested: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-30
 tags: [agentes, desktop, local-first, plugins, orquestracao, harness, electron, rust, mcp]
 ---
 
@@ -154,6 +154,7 @@ Exemplos derivados do README, não instruções oficiais além do que ele public
 - **Conceitos:** [Agent harness](../../../concepts/agent-harness.md) — o PI-Desktop embarca um engine de agente e adiciona o workspace; [Plugins de agente](../../../concepts/plugins-de-agente.md) — o mecanismo central de extensão; [Orquestração multiagente](../../../concepts/orquestracao-multiagente.md) — subagentes e Worker Sessions; [Memória de agente](../../../concepts/memoria-de-agente.md) — sessões persistentes e retomada; [Model Context Protocol](../../../concepts/model-context-protocol.md) — plugins podem expor servidores MCP.
 - **Alternativas:** [HarnessMD/munder-difflin](../harnessmd/munder-difflin.md) — escritório desktop sobre CLIs; [affaan-m/ECC](../affaan-m/ecc.md) e [garrytan/gstack](../garrytan/gstack.md) — harnesses sobre CLIs existentes.
 - **Depende de:** [pi (badlogic/pi-mono)](https://github.com/badlogic/pi-mono) — runtime `pi-ai`, `pi-agent-core` e `pi-coding-agent`; não documentado na wiki.
+- **Comparável a:** [pingdotgg/t3code](../pingdotgg/t3code.md) — mesma ideia de workspace desktop com sessões persistentes sobre agentes de código, mas o T3 Code controla múltiplos agentes externos via ACP em vez de embarcar um único runtime próprio.
 
 ## Perguntas abertas
 
