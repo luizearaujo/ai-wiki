@@ -1001,3 +1001,15 @@
 - Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
 - Sinalizado nas Limitações: a licença MIT cobre só o código; nome "T3 Code", wordmark, logos e ícones ficam fora da licença e reservados à T3 Tools, Inc., com aviso explícito do README sobre ação legal contra forks que se passem por oficiais — mesmo padrão já aplicado a `anshpay/simbox`.
 - Repositório com quase um ano (criado em 2026-02-08) e adoção grande (117.885 estrelas, 19.199 forks).
+
+## [2026-12-31] ingest | nvidia/Nemotron-Labs-Cascade-3-30B-A3B (Hugging Face Space)
+- URL original era um link encurtado `share.google` para `https://huggingface.co/spaces/nvidia/Nemotron-Labs-Cascade-3-30B-A3B` — um Space (app hospedado), não um repositório de modelo nem uma skill. Tratado como ingestão de repositório, com o README do Space fazendo o papel do `README.md`.
+- Commit do Space (`sha` reportado pela API) resolvido em `0a242d3a03f38f97249d9acadd142768261d0f4a`; a primeira tentativa de ler o README cru retornou HTTP 429 (rate limit) tanto via `curl` quanto via um subagente de fetch; conseguiu-se o conteúdo via `.../resolve/<sha>/README.md` com retry.
+- Criada `repos/huggingface.co/nvidia/spaces-nemotron-labs-cascade-3-30b-a3b.md`. Segundo repositório não-GitHub da wiki (depois de `LoyalAI/loyal-6gb`) e primeiro Hugging Face **Space** (em vez de repositório de modelo) documentado.
+- Modelo subjacente (`nvidia/Nemotron-Labs-Cascade-3-30B-A3B`, sem `spaces/`) descrito apenas a partir do que o README do Space publica sobre ele; o model card propriamente dito não foi lido nesta ingestão.
+- Atualizada `entities/nvidia.md`: a organização NVIDIA passou a ser documentada também pela presença no Hugging Face (org `nvidia`), distinta da organização GitHub `NVIDIA-NeMo` já coberta; link cruzado nos dois sentidos.
+- Atualizada `repos/github.com/nvidia-nemo/nemotron.md`: adicionada relação "Possível parente" com o Cascade-3, já que o "Nemotron 3.5 Lightning" citado ali tem a mesma escala (30B/3B) e a mesma licença (OpenMDW-1.1) — não confirmado se é o mesmo modelo; sinalizado como pergunta aberta nas duas páginas.
+- Repositório adicionado à categoria "Modelos abertos e treinamento de LLMs" em `categorias.md` (não "Inferência local": o Space roda hospedado no ZeroGPU da Hugging Face, não localmente).
+- Atualizados `index.md`, `categorias.md` e `README.md` (contagens e listas).
+- Sinalizado nas Limitações: o README traz o selo "Built with ML Intern" e tags `ml-intern`/`zerogpu`, e declara seguir o layout de dois outros Spaces não documentados (`facebook/grog3d`, `akhaliq/NemoChonk-95B-Chat`) — indício de que o código do app foi gerado por um agente, não escrito à mão; benchmarks e detalhes de treinamento ("Cascade RL") são afirmações do próprio fornecedor, não verificadas de forma independente.
+- Space recente (criado em 2026-12-19, consultado dois dias depois da última modificação): 61 likes no momento da ingestão.

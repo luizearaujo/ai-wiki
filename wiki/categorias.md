@@ -1,7 +1,7 @@
 ---
 type: category
 created: 2026-10-19
-updated: 2026-12-30
+updated: 2026-12-31
 tags: [navegacao, categorias, indice-tematico]
 ---
 
@@ -577,6 +577,7 @@ tags: [navegacao, categorias, indice-tematico]
 - [Instituto-IA-LNCC/manaca-1b-base](repos/github.com/instituto-ia-lncc/manaca-1b-base.md) — modelo base de ~1,72B treinado do zero para português do Brasil, com corpus de ~20,1B tokens, tokenizador próprio, pré-treino em Megatron-LM, conversão para HuggingFace e avaliação pareada em quatro benchmarks.
 - [MakazhanAlpamys/Soup](repos/github.com/makazhanalpamys/soup.md) — CLI Python que fine-tuna qualquer modelo do HuggingFace a partir de um único YAML, com layer streaming para treinar modelos 8B em GPUs laptop de 4 GB de VRAM.
 - [NVIDIA-NeMo/Nemotron](repos/github.com/nvidia-nemo/nemotron.md) — hub de receitas de treinamento (pré-treino → SFT → RL) e cookbooks de uso para a família Nemotron, incluindo o Nemotron 3 Ultra (550B/55B, híbrido Mamba-Attention MoE, contexto de 1M).
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](repos/huggingface.co/nvidia/spaces-nemotron-labs-cascade-3-30b-a3b.md) — Space de chat studio e workflow canvas (Gradio/ZeroGPU) para o Cascade-3, MoE híbrido Mamba-Attention de 30B/3B parâmetros com contexto de 1M, voltado a codificação agêntica e raciocínio.
 
 **Entidades**
 - [Edge0-AI](entities/edge0-ai.md)

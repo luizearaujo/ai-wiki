@@ -2,7 +2,7 @@
 
 > Catálogo de todas as páginas da wiki. Atualize a cada ingestão, consulta arquivada ou remoção.
 > Para navegação por assunto, veja o [catálogo de categorias](categorias.md).
-> Última atualização: 2026-12-30 (1 repositório: pingdotgg/t3code; 1 entidade: Ping.gg (pingdotgg))
+> Última atualização: 2026-12-31 (1 repositório: nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
 
 ## Repositórios
 
@@ -88,6 +88,7 @@
 - [nextlevelbuilder/ui-ux-pro-max-skill](repos/github.com/nextlevelbuilder/ui-ux-pro-max-skill.md) — Skill, motor de busca em Python e CLI que geram design systems para UI/UX a partir de catálogos de estilos, paletas, tipografia, UX e 22 stacks, com persistência em MASTER.md.
 - [nvdriver/nvdriver](repos/github.com/nvdriver/nvdriver.md) — driver de kernel Linux clean-room em Rust que substitui o driver proprietário da NVIDIA (Maxwell a Rubin), mantendo userspace CUDA/Vulkan/PyTorch intacto e sem travas de software.
 - [NVIDIA-NeMo/Nemotron](repos/github.com/nvidia-nemo/nemotron.md) — hub de receitas de treinamento e cookbooks de uso para a família Nemotron, incluindo o Nemotron 3 Ultra (550B/55B, híbrido Mamba-Attention MoE, contexto de 1M).
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](repos/huggingface.co/nvidia/spaces-nemotron-labs-cascade-3-30b-a3b.md) — Space de chat studio e workflow canvas para o Cascade-3, MoE híbrido Mamba-Attention de 30B/3B parâmetros.
 - [obra/superpowers](repos/github.com/obra/superpowers.md) — metodologia de desenvolvimento com skills compostas que disparam automaticamente — design, plano, TDD por subagentes e revisão — em mais de uma dezena de harnesses de agente.
 - [open-gsd/gsd-core](repos/github.com/open-gsd/gsd-core.md) — "Git. Ship. Done": framework de engenharia de contexto e spec-driven development que conduz agentes de código por um loop de cinco fases com subagentes de contexto limpo; sucessor de glittercowboy/get-shit-done.
 - [Open-LLM-VTuber/Open-LLM-VTuber](repos/github.com/open-llm-vtuber/open-llm-vtuber.md) — companheiro de IA por voz com percepção visual e avatar Live2D, offline-capaz; v1 em manutenção enquanto a v2 (reescrita completa) está em planejamento.

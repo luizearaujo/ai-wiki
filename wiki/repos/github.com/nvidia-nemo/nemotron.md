@@ -10,7 +10,7 @@ language: Jupyter Notebook
 status: active
 created: 2026-10-28
 ingested: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-31
 tags: [llm, moe, mamba, mixture-of-experts, agentic-ai, pretraining, reinforcement-learning, nvidia, nemotron, plugins-de-agente, claude-code]
 ---
 
@@ -103,6 +103,7 @@ Exemplos derivados do README; não são instruções oficiais além do que ele p
 - Mantido por: [NVIDIA](../../../entities/nvidia.md).
 - Fonte que motivou a ingestão: [página de pesquisa do Nemotron 3 Ultra](https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/) (não é repositório nem skill; usada como fonte complementar de arquitetura e benchmarks).
 - Repositórios irmãos citados como dependências (não ingeridos nesta wiki): `NVIDIA-NeMo/DataDesigner`, `NVIDIA-NeMo/Megatron-Bridge`, `NVIDIA-NeMo/Automodel`, `NVIDIA-NeMo/RL`, `NVIDIA-NeMo/Evaluator`, `NVIDIA/NeMo-Curator`.
+- Possível parente: [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](../../huggingface.co/nvidia/spaces-nemotron-labs-cascade-3-30b-a3b.md), Space de demo no Hugging Face para um MoE híbrido Mamba-Attention de 30B/3B — mesma escala e licença (OpenMDW-1.1) do "Nemotron 3.5 Lightning" citado aqui; não confirmado se é o mesmo modelo.
 - Conceitos: nenhum conceito dedicado nesta wiki cobre "arquitetura híbrida Mamba-Attention com MoE" ou "quantização NVFP4"; a página fica listada na categoria [Modelos abertos e treinamento de LLMs](../../../categorias.md#modelos-abertos-e-treinamento-de-llms).
 
 ## Perguntas abertas
