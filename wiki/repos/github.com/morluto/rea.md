@@ -4,13 +4,13 @@ url: https://github.com/morluto/rea
 host: github.com
 owner: morluto
 repo: rea
-commit: 9e372c6bc914b15e2f778f969da4fd3e11483d78
+commit: ec47190da03da0f7022cb23c2f8bcf3c95c120a9
 license: MIT
 language: TypeScript
 status: active
 created: 2026-10-17
-ingested: 2026-10-17
-updated: 2026-10-17
+ingested: 2026-12-31
+updated: 2026-12-31
 tags: [agentes, engenharia-reversa, mcp, analise-binaria, cli, local-first]
 ---
 
@@ -49,7 +49,9 @@ Resumo da tabela do README:
 | Outros artefatos | WASM, EVM, SQLite, crashes, sinais e pacotes | Ferramentas específicas, em grande parte fornecidas pelo usuário |
 | Comportamento de processo | Saída de terminal, interações, exit, observações de filesystem e comparação de execuções | PTY nativo em Linux/macOS |
 
-O setup pode instalar o Hopper com aprovação; Ghidra e IDA usam instalações existentes. Requisito base: Node.js 22.x (>=22.19), 24.x (>=24.11) ou 26+, e npm.
+O setup pode instalar o Hopper com aprovação; Ghidra, IDA e **Kuna** (citado pela primeira vez no README atual) usam instalações existentes. Para inspeção em tempo de execução, o agente também pode usar **Frida** (ler memória do processo) ou, no Linux, **GDB/Rizin** — trio não detalhado na ingestão anterior. Requisito base: Node.js 22.x (>=22.19), 24.x (>=24.11) ou 26+, e npm.
+
+A tabela granular de alvos/requisitos (linha a linha por formato) que constava no README antigo não está mais no README atual: a lista de alvos virou prosa curta ("binários nativos, apps JavaScript/Electron, sites, assemblies .NET, apps Android, firmware e atividade de runtime/rede gravada") apontando para `docs/reference/supported-targets.md`, não lido nesta ingestão — a tabela abaixo é mantida como registro editorial da ingestão anterior, não como afirmação atual do projeto.
 
 ## Instalação e uso rápido
 
@@ -78,6 +80,10 @@ Exemplos derivados do README — não são instruções oficiais além do que el
 - **Reconstruir um cálculo:** o showcase DX-Ball segue uma chamada de som até o helper de posição→pan, inspeciona as instruções e transforma pseudocódigo incompleto em C; a reconstrução passa 3.205 casos x86 originais e reproduz os 63 bytes da função compilada.
 - **Rastrear uma ponte Electron:** o showcase do Notion encontra a API de clipboard do renderer, segue por preload e IPC até o processo principal e inspeciona o formato de clipboard rico.
 - **Recuperar código legado:** o showcase TH04 inspeciona instruções de 16 bits de um jogo PC-98 e compara o C++ reconstruído com a saída do compilador histórico.
+- **Novos showcases no README atual (2026-12-31), não presentes na ingestão anterior:**
+  - **Dinosaur game:** encontra a regra que acelera o jogo (velocidade inicial 6, incremento de 0,001 por update até 13) e reconstrói com um slider de velocidade.
+  - **Aegis (autenticador Android):** recupera como o app gera códigos de seis dígitos a cada 30s e reconstrói o cálculo com um relógio ajustável.
+  - **CTF (DownUnderCTF):** encontra as checagens de um desafio de "máscaras", converte em 26 equações e resolve a flag.
 
 ## Quando usar (e quando não usar)
 
@@ -93,14 +99,17 @@ Exemplos derivados do README — não são instruções oficiais além do que el
 - **Ferramentas comerciais.** O REA não fornece licenças, chaves ou ativação; o usuário precisa obter e estar autorizado a usar IDA, Hopper e JEB.
 - **Análise local, política do provedor.** O README afirma que a análise é local, mas o provedor do modelo do agente tem política de dados própria.
 - **Projeto em mudança rápida.** O README recomenda manter a instalação atualizada e atualizar antes de reportar bugs.
-- **Distribuição.** Só as fontes oficiais citadas devem ser tratadas como distribuição legítima.
+- **Distribuição.** Só as fontes oficiais citadas devem ser tratadas como distribuição legítima: `morluto/rea`, `rea.tools` ou o pacote npm `rea-agents`.
+- **Documentação migrou para o site.** O README atual (commit `ec47190da0...`) é muito mais enxuto que o da ingestão anterior: a tabela de alvos/requisitos, os contratos de ferramentas MCP e os guias de instalação/CLI foram movidos para `rea.tools` e para arquivos em `docs/` (`docs/getting-started/installation.md`, `docs/getting-started/cli.md`, `docs/reference/mcp-contracts.md`, `docs/reference/supported-targets.md`), nenhum lido nesta ingestão — regra do schema é ler só o README.
+- **Ambiente de treino para agentes (novo).** O README atual cita "Practice environments": construir uma cópia local de uma sessão web gravada ou de um app desktop Linux para o agente praticar e ter o resultado checado — ver [Build an RL environment](https://rea.tools/guides/rl-environments/), não lido aqui.
 
 ## Estado e adoção
 
-- **Versão:** o README não fixa uma versão; a última release observada via API do GitHub em 2026-10-17 era `rea-agents-6.5.0` (2026-10-14).
-- **Popularidade (observada em 2026-10-17):** ~305 mil estrelas, ~77 mil forks e ~1,2 mil issues abertas. O README celebra a marca de 300 mil estrelas. Números voláteis.
-- **Atividade:** último push em 2026-10-17; repositório criado em 2026-04-14.
-- **Licença:** MIT para o código do REA; materiais de terceiros mantêm suas licenças.
+- **Versão:** o README não fixa uma versão; a última release observada via API do GitHub em 2026-12-31 era `rea-agents-7.2.0` (2026-12-17), ante `rea-agents-6.5.0` (2026-10-14) na ingestão anterior.
+- **Popularidade (observada em 2026-12-31):** 518.058 estrelas, 122.362 forks e 1.092 issues abertas — crescimento contínuo desde os ~305 mil/~77 mil/~1,2 mil registrados em 2026-10-17, consistente com a trajetória já sinalizada como "números voláteis" na ingestão anterior. Também existe selo de downloads mensais do pacote npm `rea-agents` no README, sem número fixo lido aqui.
+- **Atividade:** último push em 2026-12-30; repositório criado em 2026-04-14.
+- **Licença:** MIT para o código do REA; materiais de terceiros mantêm suas licenças (agora com `THIRD_PARTY_NOTICES.md` citado explicitamente para o inventário de dependências e termos de ferramentas externas).
+- **Traduções:** o README cresceu de nenhuma tradução citada para 26 idiomas (`docs/readme/README_<lang>.md`), sinal de internacionalização desde a ingestão anterior.
 
 ## Relações
 
@@ -111,13 +120,16 @@ Exemplos derivados do README — não são instruções oficiais além do que el
 
 ## Perguntas abertas
 
-- Quais são os contratos exatos das ferramentas MCP e o formato dos resultados? (não lidos nesta ingestão)
-- Como funciona a seleção de provider e o que cada um suporta por plataforma?
+- Quais são os contratos exatos das ferramentas MCP e o formato dos resultados? Agora documentados em `docs/reference/mcp-contracts.md` (rea.tools), não lido nesta ingestão.
+- Como funciona a seleção de provider e o que cada um suporta por plataforma? Ver `docs/reference/supported-targets.md#choosing-a-deep-analysis-provider`, não lido.
 - Qual é o custo real de tokens/contexto de uma investigação?
-- Quais lanes de teste com ferramentas reais cobrem cada provider? O README cita `docs/testing.md`, não consultado.
+- Quais lanes de teste com ferramentas reais cobrem cada provider? O README cita `docs/development/testing.md` (antes `docs/testing.md`), não consultado.
 - Como o REA se compara, na prática, a Ghidra/IDA + agentes?
+- O que é o "Kuna" citado como novo provider de decompilação nativa, e como ele se diferencia de Hopper/Ghidra/IDA?
+- O que os "ambientes de prática" (RL environments) do README atual fazem exatamente, e como o resultado da prática do agente é "checado"?
 
 ## Fontes
 
-- README: https://raw.githubusercontent.com/morluto/rea/9e372c6bc914b15e2f778f969da4fd3e11483d78/README.md (commit `9e372c6bc914b15e2f778f969da4fd3e11483d78`, consultado em 2026-10-17). Somente o README foi lido; os demais arquivos do repositório não foram consultados.
-- Metadados do GitHub API: repositório `morluto/rea` e última release, consultados em 2026-10-17.
+- README: https://raw.githubusercontent.com/morluto/rea/ec47190da03da0f7022cb23c2f8bcf3c95c120a9/README.md (commit `ec47190da03da0f7022cb23c2f8bcf3c95c120a9`, consultado em 2026-12-31). Somente o README foi lido; os demais arquivos do repositório não foram consultados.
+- README no commit `9e372c6bc914b15e2f778f969da4fd3e11483d78` (ingestão anterior, 2026-10-17), para comparação do que mudou — o README foi reestruturado em torno de showcases e links para `rea.tools`, com a documentação técnica detalhada movida para fora do README.
+- Metadados do GitHub API: repositório `morluto/rea` e última release, consultados em 2026-12-31.

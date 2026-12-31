@@ -37,7 +37,6 @@
 - [Drumih/turbo-fieldfare](repos/github.com/drumih/turbo-fieldfare.md) — runtime Swift + Metal para Gemma 4 26B-A4B em ~2 GB de RAM em Apple Silicon: core residente, experts roteados via SSD com cache LFU, app nativo, CLI e servidor OpenAI-compatible.
 - [duixcom/Duix-Avatar](repos/github.com/duixcom/duix-avatar.md) — ferramenta offline de clonagem de aparência e voz que sintetiza vídeos de um avatar digital com lip-sync, a partir de texto ou fala.
 - [Edge0-AI/Edge0](repos/github.com/edge0-ai/edge0.md) — framework de inferência MoE em streaming e família de modelos fundação com até 145B parâmetros para laptops e celulares, via Latent MoE, offload de especialistas no SSD e router preditivo.
-- [Egonex-AI/Understand-Anything](repos/github.com/egonex-ai/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto.
 - [every-app/open-seo](repos/github.com/every-app/open-seo.md) — stack de SEO self-hosted com servidor MCP e Agent Skills para pesquisa de palavra-chave, rastreamento de posição, backlinks e auditoria de site.
 - [FareedKhan-dev/kimi-k3-in-c](repos/github.com/fareedkhan-dev/kimi-k3-in-c.md) — runtime de inferência em C99 puro que executa o Kimi K3 (2,78T parâmetros) com apenas 8 GB de RAM e sem GPU, via streaming de experts do disco e quantização MXFP4.
 - [Fincept-Corporation/FinceptTerminal](repos/github.com/fincept-corporation/finceptterminal.md) — terminal financeiro desktop nativo em C++20/Qt6 com 37 agentes, 100+ conectores, analytics institucional, node editor e paper/live trading.
@@ -67,6 +66,7 @@
 - [JustAResearcher/gpu-unlock-ada](repos/github.com/justaresearcher/gpu-unlock-ada.md) — fork do gpu-unlock que estende o desbloqueio de tensor cores à RTX 4090 e a uma lista crescente de GPUs Ada Lovelace experimentais, com opt-in por chip.
 - [JustVugg/colibri](repos/github.com/justvugg/colibri.md) — motor de inferência em C puro para MoE: parte densa na RAM, experts roteados lidos do disco, tiers opcionais de GPU e servidor compatível com OpenAI, Anthropic e MCP.
 - [kalil0321/reverse-api-engineer](repos/github.com/kalil0321/reverse-api-engineer.md) — CLI Python que captura tráfego HTTP de qualquer site via HAR (manual ou agente: Chrome MCP, Playwright MCP, Vercel agent-browser) e gera clientes tipados em 10 linguagens, com múltiplos SDKs de agente e um modo totalmente local para sites sensíveis.
+- [KnowifyLab/Understand-Anything](repos/github.com/knowifylab/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto; antes sob a organização Egonex-AI (transferido em 2026-12-31).
 - [langflow-ai/langflow](repos/github.com/langflow-ai/langflow.md) — plataforma visual para construir e implantar agentes e workflows de IA, publicáveis como API ou servidor MCP.
 - [langgenius/dify](repos/github.com/langgenius/dify.md) — plataforma open source de aplicações LLM com workflow, RAG, agentes autônomos com sandbox, LLMOps e marketplace de ferramentas.
 - [Leonxlnx/taste-skill](repos/github.com/leonxlnx/taste-skill.md) — Família de Agent Skills anti-slop que sorteia direção de arte, usa imagens reais creditadas e inspeciona a página em navegador; a skill padrão também cobre dashboards e telas de app.
@@ -174,7 +174,7 @@
 - [TDD Red-Green-Refactor](skills/github.com/google-labs-code/design.md/tdd-red-green-refactor.md) — ciclo vermelho-verde-refatorar em TypeScript, um teste por vez, com proibição de escrever testes em lote.
 - [Typed Service Contracts](skills/github.com/google-labs-code/design.md/typed-service-contracts.md) — arquitetura spec/handler com schemas Zod, erros exaustivos e Result Pattern para fronteiras previsíveis.
 - [UI/UX Pro Max](skills/github.com/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max.md) — base pesquisável de estilos, paletas, tipografia, UX e 22 stacks, com design system persistente.
-- [Understand](skills/github.com/egonex-ai/understand-anything/understand.md) — método em sete fases para gerar e validar um grafo de conhecimento de código com dashboard interativo.
+- [Understand](skills/github.com/knowifylab/understand-anything/understand.md) — método em sete fases para gerar e validar um grafo de conhecimento de código com dashboard interativo.
 - [UX Audit Rethink](skills/github.com/mastepanoski/claude-skills/ux-audit-rethink.md) — auditoria ampla de UX com os frameworks de Morville, ISO e interaction design.
 
 ## Conceitos
@@ -258,7 +258,6 @@
 - [Drumih](entities/drumih.md) — Andrey Mikhaylov, engenheiro iOS e Metal, autor do TurboFieldfare, runtime de inferência para Gemma 4 26B-A4B em Apple Silicon.
 - [Duix](entities/duixcom.md) — empresa de Singapura especializada em soluções de avatar digital, que abriu o código de sua tecnologia de clonagem e produção de vídeo.
 - [Edge0-AI](entities/edge0-ai.md) — organização criadora do motor de inferência Edge0 e dos modelos fundação nativos de dispositivo com até 145B parâmetros via Latent MoE e streaming de pesos.
-- [Egonex-AI](entities/egonex-ai.md) — organização que mantém o Understand Anything, plugin de skills que gera grafos de conhecimento de código com dashboard.
 - [Every App (every-app)](entities/every-app.md) — organização mantenedora do OpenSEO, stack de SEO self-hosted com servidor MCP e Agent Skills.
 - [FareedKhan-dev (Fareed Khan)](entities/fareedkhan-dev.md) — autor do kimi-k3-in-c, runtime em C99 puro que roda o Kimi K3 com 8 GB de RAM e sem GPU.
 - [Fincept Corporation](entities/fincept-corporation.md) — empresa indiana do Fincept Terminal, com edição aberta AGPL e edição Enterprise proprietária, além da Data API e do Quantcept.
@@ -289,6 +288,7 @@
 - [Johnny (JohnnyVizz)](entities/johnnyvizz.md) — autor do claude-kit, catálogo de skills e mods para Claude Code.
 - [Julius Brussee (juliusbrussee)](entities/juliusbrussee.md) — Desenvolvedor autor do `caveman`, skill e proxy que reduzem tokens comprimindo a comunicação do agente.
 - [JustAResearcher (Tim)](entities/justaresearcher.md) — autor do gpu-unlock-ada, fork do gpu-unlock que estende o desbloqueio de tensor cores para RTX 4090 e GPUs Ada Lovelace experimentais.
+- [KnowifyLab](entities/knowifylab.md) — organização que mantém o Understand Anything, plugin de skills que gera grafos de conhecimento de código com dashboard; sucede a Egonex-AI na propriedade do repositório desde 2026-12-31.
 - [Langflow](entities/langflow-ai.md) — organização mantenedora do Langflow, builder visual de agentes/workflows publicáveis como API ou MCP.
 - [LangGenius](entities/langgenius.md) — organização mantenedora do Dify, plataforma de apps LLM com workflow, RAG, agentes e LLMOps.
 - [Leon Lin (leonxlnx)](entities/leonxlnx.md) — autor do pacote `taste-skill`, com 16 skills de direção de arte, redesign e geração de imagens.

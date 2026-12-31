@@ -100,7 +100,7 @@ Exemplos derivados do README, não instruções oficiais além do que ele public
 - **Use quando:** a equipe precisa instalar a mesma skill em muitos harnesses e manter os arquivos gerados sincronizados por CLI.
 - **Evite quando:** o trabalho é backend, modelagem de dados ou infraestrutura sem interface visual; ou quando o processo exige curadoria própria de design e um catálogo externo não é aceitável.
 - **Evite quando:** a organização precisa do tier Premium (marca, imagens, tokens corporativos) — esse conteúdo não é aberto.
-- **Alternativas documentadas:** [Impeccable](../../../skills/github.com/pbakaus/impeccable/impeccable.md) para direção de arte e revisão; [Design Taste Frontend](../../../skills/github.com/leonxlnx/taste-skill/design-taste-frontend.md) para regras anti-slop de frontend; [Understand](../../../skills/github.com/egonex-ai/understand-anything/understand.md) para compreensão de código, não de design.
+- **Alternativas documentadas:** [Impeccable](../../../skills/github.com/pbakaus/impeccable/impeccable.md) para direção de arte e revisão; [Design Taste Frontend](../../../skills/github.com/leonxlnx/taste-skill/design-taste-frontend.md) para regras anti-slop de frontend; [Understand](../../../skills/github.com/knowifylab/understand-anything/understand.md) para compreensão de código, não de design.
 
 ## Limitações e cuidados
 

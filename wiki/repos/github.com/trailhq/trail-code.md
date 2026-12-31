@@ -78,7 +78,7 @@ trail init        # detecta agentes, constrói o graft map, cria .trail/, escrev
 
 - Mantido por: [trailhq](../../../entities/trailhq.md)
 - Conceitos: [Grafo de conhecimento de código](../../../concepts/grafo-de-conhecimento-de-codigo.md), [Memória de agente](../../../concepts/memoria-de-agente.md), [Model Context Protocol (MCP)](../../../concepts/model-context-protocol.md)
-- Alternativas (grafo de código): [Graphify-Labs/graphify](../graphify-labs/graphify.md), [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md); (memória de agente): [thedotmack/claude-mem](../thedotmack/claude-mem.md)
+- Alternativas (grafo de código): [Graphify-Labs/graphify](../graphify-labs/graphify.md), [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md); (memória de agente): [thedotmack/claude-mem](../thedotmack/claude-mem.md)
 
 ## Perguntas abertas
 

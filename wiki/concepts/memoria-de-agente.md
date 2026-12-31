@@ -56,7 +56,7 @@ Questões de projeto que aparecem em todos:
 - [volcengine/OpenViking](../repos/github.com/volcengine/openviking.md) — memória, conhecimento (RAG) e skills unificados num filesystem virtual `viking://`, com três camadas de carregamento (abstract, overview, detalhe), busca restrita a diretório/subárvore e sessões "commitáveis" que extraem memórias em Markdown.
 - [Graphify-Labs/graphify](../repos/github.com/graphify-labs/graphify.md) — grafo de conhecimento do código como memória consultável, sem vector store.
 - [thedotmack/claude-mem](../repos/github.com/thedotmack/claude-mem.md) — hooks de ciclo de vida capturam observações de sessão, comprimem com IA e as reinjetam via busca híbrida SQLite FTS5 + Chroma em 3 camadas (índice, timeline, detalhe).
-- [skill understand](../skills/github.com/egonex-ai/understand-anything/understand.md) — grafo persistente por projeto, com fingerprints e atualização incremental.
+- [skill understand](../skills/github.com/knowifylab/understand-anything/understand.md) — grafo persistente por projeto, com fingerprints e atualização incremental.
 - [TauricResearch/TradingAgents](../repos/github.com/tauricresearch/tradingagents.md) — memory log sempre ativo em Markdown: cada decisão é liquidada quando o horizonte vence, com retorno realizado, alfa contra benchmark e reflexão consumida pelo gestor de portfólio.
 - [trailhq/Trail-Code](../repos/github.com/trailhq/trail-code.md) — "learnings" como arquivos Markdown em três escopos (pessoal, repositório, equipe), salvos pelo próprio agente a partir das conversas e verificados contra o diff antes de um PR (`trail check`).
 - [zazencodes/zazencodes-season-3](../repos/github.com/zazencodes/zazencodes-season-3.md) — duas variações: `bookkeeping-agent` guarda dados do usuário (despesas, fatos, recibos) em `memory/` como JSON/markdown, com um `brain/brain.md` para categorias e convenções; `hermes-hostinger-webui-memory` documenta como plugar o Honcho como memória externa em um agente Hermes self-hosted, no lugar da memória nativa em markdown local.
@@ -90,7 +90,7 @@ Questões de projeto que aparecem em todos:
 - [HarnessMD/munder-difflin](../repos/github.com/harnessmd/munder-difflin.md) — README no commit `436d65a74a69d347c57641fbace4eb822bf98600` (consultado em 2026-10-19).
 - [bytedance/deer-flow](../repos/github.com/bytedance/deer-flow.md) — README no commit `fee0cd0c180874325305e995197db99f03fa6a6f` (consultado em 2026-10-19).
 - [Graphify-Labs/graphify](../repos/github.com/graphify-labs/graphify.md) — README no commit `86c57be8204673c2a1b9849a3292a7dd3ab373d8` (consultado em 2026-10-19).
-- [skill understand](../skills/github.com/egonex-ai/understand-anything/understand.md) — página do skills.sh (consultada em 2026-10-19).
+- [skill understand](../skills/github.com/knowifylab/understand-anything/understand.md) — página do skills.sh (consultada em 2026-10-19; repositório-fonte transferido de `egonex-ai` para `knowifylab` em 2026-12-31).
 - [TauricResearch/TradingAgents](../repos/github.com/tauricresearch/tradingagents.md) — README no commit `e8f5503e9b86d5c2710b0c76b1f686703968c9df` (consultado em 2026-10-19).
 - [trailhq/Trail-Code](../repos/github.com/trailhq/trail-code.md) — README no commit `b1211efd3eef0efa121b93800e5dd8e547aead77` (consultado em 2026-10-21).
 - [zazencodes/zazencodes-season-3](../repos/github.com/zazencodes/zazencodes-season-3.md) — clone local no commit `555467c365e6750278efba09349369109f62f65f`, `bookkeeping-agent/cloud/README.md` e READMEs de `hermes-hostinger-webui-memory` (consultado em 2026-10-21).

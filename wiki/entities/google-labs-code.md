@@ -41,7 +41,7 @@ A produção observada combina três linhas:
 - **Associado a:** Google Labs e ao pacote npm `@google/design.md`; vínculo corporativo oficial não verificado nesta wiki.
 - **Publica:** as quatro skills de `design.md` documentadas em [Skills, instruções e personalidades de agente](../categorias.md#skills-instruções-e-personalidades-de-agente) e na categoria [Engenharia e interfaces agent-first](../categorias.md#engenharia-e-interfaces-agent-first).
 - **Conceitos relacionados:** [CLI agent-first](../concepts/cli-agent-first.md), [Contratos tipados de serviço](../concepts/contratos-tipados-de-servico.md) e [TDD para agentes](../concepts/tdd-para-agentes.md).
-- **Ecossistema semelhante:** [Egonex-AI](egonex-ai.md) e [Graphify Labs](graphify-labs.md) também publicam skills e ferramentas de contexto para agentes.
+- **Ecossistema semelhante:** [KnowifyLab](knowifylab.md) (antes Egonex-AI) e [Graphify Labs](graphify-labs.md) também publicam skills e ferramentas de contexto para agentes.
 
 ## Fontes
 

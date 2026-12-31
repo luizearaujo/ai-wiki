@@ -25,13 +25,13 @@ Os demais repositórios públicos não foram examinados nesta wiki.
 
 ## Relevância no ecossistema
 
-Autor de uma entrada direta na categoria de ferramentas que transformam código em artefato visual explicável, ao lado de [tt-a1i](../entities/tt-a1i.md) ([archify](../repos/github.com/tt-a1i/archify.md)) e [Egonex-AI](../entities/egonex-ai.md) ([Understand Anything](../repos/github.com/egonex-ai/understand-anything.md)) — o próprio README do Floorplan compara os três diretamente. Relevância, por ora, restrita a essa autoria; sem histórico profissional adicional no material consultado.
+Autor de uma entrada direta na categoria de ferramentas que transformam código em artefato visual explicável, ao lado de [tt-a1i](../entities/tt-a1i.md) ([archify](../repos/github.com/tt-a1i/archify.md)) e [KnowifyLab](../entities/knowifylab.md) ([Understand Anything](../repos/github.com/knowifylab/understand-anything.md), antes sob a organização Egonex-AI) — o próprio README do Floorplan compara os três diretamente. Relevância, por ora, restrita a essa autoria; sem histórico profissional adicional no material consultado.
 
 ## Relações
 
 - **Mantém:** [haydenschmitty/floorplan](../repos/github.com/haydenschmitty/floorplan.md).
 - **Associado a:** [Grafo de conhecimento de código](../concepts/grafo-de-conhecimento-de-codigo.md), [Plugins de agente](../concepts/plugins-de-agente.md).
-- **Concorre com:** [tt-a1i](../entities/tt-a1i.md), [Egonex-AI](../entities/egonex-ai.md).
+- **Concorre com:** [tt-a1i](../entities/tt-a1i.md), [KnowifyLab](../entities/knowifylab.md).
 
 ## Fontes
 

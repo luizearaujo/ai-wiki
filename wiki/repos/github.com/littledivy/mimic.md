@@ -4,13 +4,13 @@ url: https://github.com/littledivy/mimic
 host: github.com
 owner: littledivy
 repo: mimic
-commit: 8cf998ac0b365806d8e522d34107cc504ecaa345
+commit: c9ea7b1d3e76823ed5c1102a6d8f0c5b99347af3
 license: MIT
 language: Python
 status: active
 created: 2026-10-18
-ingested: 2026-10-18
-updated: 2026-10-18
+ingested: 2026-12-31
+updated: 2026-12-31
 tags: [agentes, engenharia-reversa, mitmproxy, code-generation, claude, api-client]
 ---
 
@@ -51,6 +51,8 @@ sh install.sh          # instala uv se necessário, depois mimic em env isolado
 mimic doctor           # confirma que proxy + claude estão prontos
 ```
 
+Instalação manual alternativa, citada no README atualizado: `uv tool install mimic-client`.
+
 **Fluxo para iPhone:**
 
 ```bash
@@ -89,7 +91,7 @@ sess.get("/path")
 sess.post("/path", json={...})
 ```
 
-`.get`, `.post` e outros verbos retornam JSON parseado e levantam `requests.HTTPError` em erros. Se o token rotar, um `401` em requisição idempotente dispara um re-pull do mitmweb e retry automático.
+`.get`, `.post` e outros verbos retornam JSON parseado e levantam `requests.HTTPError` em erros. Se o token rotar, um `401` em requisição idempotente dispara um re-pull do mitmweb e retry automático; requisições não-idempotentes só são repetidas se `refresh=True` for passado explicitamente (precisão adicionada no README atualizado). Também existe `Session.from_har("traffic.har", "api.exemplo.com")` para construir uma sessão direto de um HAR, sem passar por `mimic gen`.
 
 ## Limitações
 
@@ -106,8 +108,8 @@ sess.post("/path", json={...})
 
 ## Estado e adoção
 
-- Último push: 2026-07-26.
-- Observado em 2026-10-18: ~2.848 stars, ~336 forks, ~6 issues abertas.
+- Último push: 2026-11-14 (era 2026-07-26 na ingestão anterior).
+- Observado em 2026-12-31: ~3.083 stars, ~383 forks, ~5 issues abertas (era ~2.848/~336/~6 em 2026-10-18 — crescimento modesto e estável).
 - Licença: MIT. Fornecido sem garantias.
 
 ## Relações
@@ -125,5 +127,6 @@ sess.post("/path", json={...})
 
 ## Fontes
 
-- README: https://raw.githubusercontent.com/littledivy/mimic/8cf998ac0b365806d8e522d34107cc504ecaa345/README.md (commit `8cf998ac0b365806d8e522d34107cc504ecaa345`, consultado em 2026-10-18). Somente o README foi lido; `docs/pinning.md`, `docs/dpop.md`, código-fonte e scripts não foram consultados.
-- Metadados: API do GitHub em 2026-10-18.
+- README: https://raw.githubusercontent.com/littledivy/mimic/c9ea7b1d3e76823ed5c1102a6d8f0c5b99347af3/README.md (commit `c9ea7b1d3e76823ed5c1102a6d8f0c5b99347af3`, consultado em 2026-12-31). Somente o README foi lido; `docs/pinning.md`, `docs/dpop.md`, código-fonte e scripts não foram consultados.
+- README no commit `8cf998ac0b365806d8e522d34107cc504ecaa345` (ingestão anterior, 2026-10-18), para comparação do que mudou — sem mudanças de mecanismo, só precisões de comportamento (retry não-idempotente, `Session.from_har`, pacote `mimic-client`).
+- Metadados: API do GitHub, consultados em 2026-12-31.

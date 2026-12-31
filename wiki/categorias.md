@@ -152,11 +152,11 @@ tags: [navegacao, categorias, indice-tematico]
 - [ComposioHQ/awesome-claude-skills](repos/github.com/composiohq/awesome-claude-skills.md) — Lista curada de mais de mil skills e plugins para Claude e agentes de código, com integração própria via MCP Gateway e 78 automações SaaS.
 - [davila7/claude-code-templates](repos/github.com/davila7/claude-code-templates.md) — CLI e catálogo web de mais de 100 agentes, comandos, MCPs, settings, hooks e skills reempacotados de dezenas de fontes, com analytics, monitor de conversas e dashboard de plugins próprios.
 - [dietrichgebert/ponytail](repos/github.com/dietrichgebert/ponytail.md) — Skill e plugin que faz o agente escrever só o código necessário — escada YAGNI em sete degraus, revisão e auditoria de risco, testes preservados e painel de custo e tokens no Claude Code.
-- [Egonex-AI/Understand-Anything](repos/github.com/egonex-ai/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto.
 - [firecrawl/cli](repos/github.com/firecrawl/cli.md) — três famílias de skills (core, build, workflows) para busca, scrape e extração web, distribuídas por catálogo próprio e instaladas em todos os harnesses detectados.
 - [github/awesome-copilot](repos/github.com/github/awesome-copilot.md) — Catálogo comunitário de agentes, instructions, skills e plugins para o GitHub Copilot, com site de busca e `llms.txt` para agentes.
 - [google/elephant-goldfish-model](repos/github.com/google/elephant-goldfish-model.md) — plugin com sete skills de design e revisão de software (brainstorm, draft, review, review loop, resolve, bootstrap, drift report) para Claude Code, Codex e Antigravity.
 - [JuliusBrussee/caveman](repos/github.com/juliusbrussee/caveman.md) — Skill e proxy que reduzem tokens de entrada e saída comprimindo a linguagem e o contexto, com roteamento de modelo, blocks reutilizáveis e compressão de logs, JSON e páginas.
+- [KnowifyLab/Understand-Anything](repos/github.com/knowifylab/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto; antes sob a organização Egonex-AI (transferido em 2026-12-31).
 - [Leonxlnx/taste-skill](repos/github.com/leonxlnx/taste-skill.md) — Família de Agent Skills anti-slop que sorteia direção de arte, usa imagens reais creditadas e inspeciona a página em navegador; a skill padrão também cobre dashboards e telas de app.
 - [MadsLorentzen/ai-job-search](repos/github.com/madslorentzen/ai-job-search.md) — skills de portal de vaga com contrato padronizado e auto-descoberta, dentro de um framework de candidatura sobre Claude Code.
 - [mattpocock/skills](repos/github.com/mattpocock/skills.md) — Coleção de skills pequenas e compostas para engenharia com agentes — grilling, domínio compartilhado, TDD, design de módulos e produtividade — instaláveis em Claude Code, Codex, Copilot, Gemini CLI e outros.
@@ -220,7 +220,7 @@ tags: [navegacao, categorias, indice-tematico]
 **Skills documentadas em outras categorias**
 - [Agent DX CLI Scale](skills/github.com/google-labs-code/design.md/agent-dx-cli-scale.md), [Ink](skills/github.com/google-labs-code/design.md/ink.md), [TDD Red-Green-Refactor](skills/github.com/google-labs-code/design.md/tdd-red-green-refactor.md) e [Typed Service Contracts](skills/github.com/google-labs-code/design.md/typed-service-contracts.md) — em [Engenharia e interfaces agent-first](#engenharia-e-interfaces-agent-first).
 - [Diagram Design](skills/github.com/cathrynlavery/diagram-design/diagram-design.md) e [Frontend Slides](skills/github.com/zarazhangrui/frontend-slides/frontend-slides.md) — em [Geração de mídia e artefatos HTML](#geração-de-mídia-e-artefatos-html).
-- [Understand](skills/github.com/egonex-ai/understand-anything/understand.md) — em [Grafos de conhecimento e contexto de código](#grafos-de-conhecimento-e-contexto-de-código).
+- [Understand](skills/github.com/knowifylab/understand-anything/understand.md) — em [Grafos de conhecimento e contexto de código](#grafos-de-conhecimento-e-contexto-de-código).
 - [UX Audit Rethink](skills/github.com/mastepanoski/claude-skills/ux-audit-rethink.md) — em [Avaliação de UX e pesquisa](#avaliação-de-ux-e-pesquisa).
 - [Gemini Web Research](skills/github.com/zazencodes/skills/gemini-web-research.md) — em [Harnesses e orquestração de agentes](#harnesses-e-orquestração-de-agentes).
 
@@ -248,14 +248,14 @@ tags: [navegacao, categorias, indice-tematico]
 
 **Repositórios**
 - [DeusData/codebase-memory-mcp](repos/github.com/deusdata/codebase-memory-mcp.md) — servidor MCP local em C puro; 162 linguagens, Hybrid LSP e 17 ferramentas.
-- [Egonex-AI/Understand-Anything](repos/github.com/egonex-ai/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto.
 - [Graphify-Labs/graphify](repos/github.com/graphify-labs/graphify.md) — skill e CLI que gera grafo com arestas `EXTRACTED`/`INFERRED`, sem vector store.
 - [haydenschmitty/floorplan](repos/github.com/haydenschmitty/floorplan.md) — plugin para Claude Code e Codex que mapeia a app do usuário em cards de inglês simples, com health check de segurança e blueprints a partir de PRD.
+- [KnowifyLab/Understand-Anything](repos/github.com/knowifylab/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto; antes sob a organização Egonex-AI (transferido em 2026-12-31).
 - [trailhq/Trail-Code](repos/github.com/trailhq/trail-code.md) — grafo de código via tree-sitter (o "graft map"), sem modelo, com camada opcional de resumos por LLM.
 - [tt-a1i/archify](repos/github.com/tt-a1i/archify.md) — Skill e CLI zero-dependency que converte ideia, plano ou repositório em diagrama interativo autocontido em HTML, com dez tipos, JSON IR tipado e validação antes da entrega.
 
 **Skills**
-- [Understand](skills/github.com/egonex-ai/understand-anything/understand.md) — método em sete fases para gerar e validar um grafo de código com dashboard.
+- [Understand](skills/github.com/knowifylab/understand-anything/understand.md) — método em sete fases para gerar e validar um grafo de código com dashboard.
 
 **Análises**
 - [Indexação da ai-wiki: o que configurar neste repositório](analyses/indexacao-da-ai-wiki.md) — avalia Understand-Anything, Graphify e qmd como camada de busca/grafo sobre a própria wiki.
@@ -266,9 +266,9 @@ tags: [navegacao, categorias, indice-tematico]
 
 **Entidades**
 - [DeusData](entities/deusdata.md)
-- [Egonex-AI](entities/egonex-ai.md)
 - [Graphify Labs](entities/graphify-labs.md)
 - [Hayden Smith (haydenschmitty)](entities/haydenschmitty.md)
+- [KnowifyLab](entities/knowifylab.md)
 - [Obsidian](entities/obsidian.md)
 - [Trail (trailhq)](entities/trailhq.md)
 
@@ -277,8 +277,8 @@ tags: [navegacao, categorias, indice-tematico]
 > Investigação de binários, aplicações e tráfego para reconstruir comportamento sem código-fonte, com evidência explícita e limitações declaradas.
 
 **Repositórios**
-- [Egonex-AI/Understand-Anything](repos/github.com/egonex-ai/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto.
 - [kalil0321/reverse-api-engineer](repos/github.com/kalil0321/reverse-api-engineer.md) — captura tráfego HTTP de qualquer site em HAR (manual ou agente autônomo) e gera clientes tipados em 10 linguagens; modos manual, agent, engineer e collector; modo isolado local para sites com dados sensíveis.
+- [KnowifyLab/Understand-Anything](repos/github.com/knowifylab/understand-anything.md) — Plugin e skill que transformam código, domínios de negócio ou wikis em grafo de conhecimento interativo com pipeline híbrido tree-sitter/LLM, dashboard, busca, tours e análise de impacto; antes sob a organização Egonex-AI (transferido em 2026-12-31).
 - [littledivy/mimic](repos/github.com/littledivy/mimic.md) — captura tráfego iOS/web e usa Claude para gerar um cliente Python a partir de sessões autenticadas.
 - [morluto/rea](repos/github.com/morluto/rea.md) — CLI e servidor MCP local para análise estática e em runtime de binários, apps e firmware.
 

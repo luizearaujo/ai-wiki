@@ -1,8 +1,8 @@
 ---
 type: analysis
-related: [concepts/wiki-pessoal-com-llms.md, repos/github.com/egonex-ai/understand-anything.md, repos/github.com/graphify-labs/graphify.md, repos/github.com/tobi/qmd.md, analyses/claude-code-graphify-obsidian.md, concepts/grafo-de-conhecimento-de-codigo.md]
+related: [concepts/wiki-pessoal-com-llms.md, repos/github.com/knowifylab/understand-anything.md, repos/github.com/graphify-labs/graphify.md, repos/github.com/tobi/qmd.md, analyses/claude-code-graphify-obsidian.md, concepts/grafo-de-conhecimento-de-codigo.md]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-31
 tags: [indexacao, busca, grafo-de-conhecimento, pkm, escala]
 ---
 
@@ -26,7 +26,7 @@ Vale notar: o gargalo não é técnico (grep/Read ainda funcionam), é de **reca
 
 | Ferramenta | Fit para indexar **esta** wiki | Por quê |
 |---|---|---|
-| [Egonex-AI/Understand-Anything](../repos/github.com/egonex-ai/understand-anything.md) | **Alto** | É o único, dos documentados, construído explicitamente para o padrão de wiki mantida por LLM — o README cita o mesmo gist `karpathy/llm-wiki` que é a fonte desta wiki. O comando `/understand-knowledge <caminho>` roda um `article-analyzer` dedicado que extrai entidades, afirmações e relações implícitas de artigos de wiki, além de um parser determinístico que já lê wikilinks e categorias de `index.md`. Entrega busca fuzzy e semântica ("quais páginas tratam de X?"), grafo force-directed com clustering de comunidades, e dashboard navegável sem precisar de LLM depois da primeira análise. |
+| [KnowifyLab/Understand-Anything](../repos/github.com/knowifylab/understand-anything.md) (citado como Egonex-AI/Understand-Anything nesta análise, de 2026-10-28; repositório transferido de owner em 2026-12-31) | **Alto** | É o único, dos documentados, construído explicitamente para o padrão de wiki mantida por LLM — o README cita o mesmo gist `karpathy/llm-wiki` que é a fonte desta wiki. O comando `/understand-knowledge <caminho>` roda um `article-analyzer` dedicado que extrai entidades, afirmações e relações implícitas de artigos de wiki, além de um parser determinístico que já lê wikilinks e categorias de `index.md`. Entrega busca fuzzy e semântica ("quais páginas tratam de X?"), grafo force-directed com clustering de comunidades, e dashboard navegável sem precisar de LLM depois da primeira análise. |
 | [Graphify-Labs/graphify](../repos/github.com/graphify-labs/graphify.md) | **Médio-alto** | Não foi desenhado para wikis especificamente, mas processa docs/Markdown nativamente e tem duas saídas diretamente úteis aqui: `--wiki` (gera uma wiki em Markdown a partir do grafo — o inverso do que já existe) e o exportador `graphify export obsidian` (documentado em `docs.graphify.com`, não no README — ver a análise [Workflow Claude Code + Graphify + Obsidian](claude-code-graphify-obsidian.md)). A consulta por `graphify query`/`explain`/`path` evita reler páginas inteiras, e a separação `EXTRACTED`/`INFERRED` dá rastreabilidade parecida com a exigência de fontes já praticada aqui. Determinístico e sem vector store — mais barato e mais auditável que o Understand-Anything. |
 | [tobi/qmd](../repos/github.com/tobi/qmd.md) | **Alto** | É literalmente a ferramenta que o concept `Wiki pessoal com LLMs` já sugeria para esta escala: busca local híbrida BM25/vetorial com reranking, CLI, servidor MCP e SDK. Ingerida em 2026-10-28, depois desta análise: MIT, mantida por Tobias Lütke (CEO da Shopify), 30.707 estrelas. Resolve busca sem adicionar um pipeline de grafo — o candidato mais barato de configurar dos três, por ser puramente retrieval, sem camada semântica de LLM sobre a estrutura das páginas. |
 | [DeusData/codebase-memory-mcp](../repos/github.com/deusdata/codebase-memory-mcp.md) | **Baixo** | Documentado como servidor MCP de grafo de código com Hybrid LSP e 162 linguagens — a proposta é indexar código-fonte com símbolos e referências de linguagem, não prosa em Markdown interligada por wikilinks. Pouco retorno para o conteúdo real deste repositório. |
@@ -48,7 +48,7 @@ Nenhuma dessas ferramentas substitui `wiki/index.md` e `wiki/categorias.md` — 
 
 ## Conclusão
 
-Sim, há sinal concreto (303 páginas, 106 repositórios, acima do "~100 fontes" que o próprio padrão-fonte desta wiki aponta como limite do índice linear) para configurar uma camada de indexação. Das ferramentas já documentadas aqui, a mais adequada ao propósito específico — indexar uma *wiki* mantida por LLM, não um codebase — é o **Egonex-AI/Understand-Anything**, por ser construído sobre o mesmo padrão-fonte (`karpathy/llm-wiki`) que esta wiki segue. O **Graphify** é a alternativa mais barata e auditável, mais forte para navegação visual via Obsidian do que para busca textual. O **[qmd](../repos/github.com/tobi/qmd.md)**, citado no próprio concept como a ferramenta de referência para esta escala, foi ingerido como página própria depois desta análise — é a opção de busca pura, mais barata que as duas de grafo por não depender de LLM para entender a estrutura das páginas. Nenhuma dessas opções substitui o bookkeeping manual (`index.md`/`categorias.md`/`log.md`) exigido pelo schema; todas operam como camada de consulta adicional sobre ele.
+Sim, há sinal concreto (303 páginas, 106 repositórios, acima do "~100 fontes" que o próprio padrão-fonte desta wiki aponta como limite do índice linear) para configurar uma camada de indexação. Das ferramentas já documentadas aqui, a mais adequada ao propósito específico — indexar uma *wiki* mantida por LLM, não um codebase — é o **[KnowifyLab/Understand-Anything](../repos/github.com/knowifylab/understand-anything.md)** (Egonex-AI/Understand-Anything quando esta análise foi escrita), por ser construído sobre o mesmo padrão-fonte (`karpathy/llm-wiki`) que esta wiki segue. O **Graphify** é a alternativa mais barata e auditável, mais forte para navegação visual via Obsidian do que para busca textual. O **[qmd](../repos/github.com/tobi/qmd.md)**, citado no próprio concept como a ferramenta de referência para esta escala, foi ingerido como página própria depois desta análise — é a opção de busca pura, mais barata que as duas de grafo por não depender de LLM para entender a estrutura das páginas. Nenhuma dessas opções substitui o bookkeeping manual (`index.md`/`categorias.md`/`log.md`) exigido pelo schema; todas operam como camada de consulta adicional sobre ele.
 
 ## Perguntas abertas
 
@@ -58,7 +58,7 @@ Sim, há sinal concreto (303 páginas, 106 repositórios, acima do "~100 fontes"
 ## Fontes
 
 - [Wiki pessoal com LLMs](../concepts/wiki-pessoal-com-llms.md) — página já existente nesta wiki, usada para o limiar de escala e a citação original a `qmd`.
-- [Egonex-AI/Understand-Anything](../repos/github.com/egonex-ai/understand-anything.md) — página já existente, commit `f2d0164f72fe678805c34245a6df36acededfebd`.
+- [KnowifyLab/Understand-Anything](../repos/github.com/knowifylab/understand-anything.md) — página já existente, commit `f2d0164f72fe678805c34245a6df36acededfebd` quando esta análise foi escrita, sob o nome `Egonex-AI/Understand-Anything`; repositório transferido para `KnowifyLab` em 2026-12-31.
 - [Graphify-Labs/graphify](../repos/github.com/graphify-labs/graphify.md) — página já existente, commit `86c57be8204673c2a1b9849a3292a7dd3ab373d8`.
 - [tobi/qmd](../repos/github.com/tobi/qmd.md) — ingerida em 2026-10-28, depois desta análise, commit `86d2365d17fc682e491c2c53d1e4a884aee8682a`.
 - [Workflow Claude Code + Graphify + Obsidian](claude-code-graphify-obsidian.md) — análise já existente, reaproveitada para a arquitetura de três camadas.

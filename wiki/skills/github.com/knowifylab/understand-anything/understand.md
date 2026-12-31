@@ -2,15 +2,15 @@
 type: skill
 name: understand
 slug: understand
-url: https://www.skills.sh/egonex-ai/understand-anything/understand
-source_url: https://github.com/egonex-ai/understand-anything
+url: https://www.skills.sh/knowifylab/understand-anything/understand
+source_url: https://github.com/KnowifyLab/understand-anything
 source_path: understand-anything-plugin/skills/understand
-author: egonex-ai
+author: knowifylab
 version: desconhecida
 license: MIT
 status: active
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-31
 tags: [grafo-de-conhecimento, codebase, analise, claude-code, agent-skills]
 ---
 
@@ -18,9 +18,11 @@ tags: [grafo-de-conhecimento, codebase, analise, claude-code, agent-skills]
 
 > Skill que orienta o agente a analisar uma base de código em sete fases e produzir um `knowledge-graph.json` que alimenta um dashboard interativo de arquitetura, componentes e relações.
 
+**Nota de 2026-12-31:** o repositório-fonte e a página do skills.sh desta skill foram transferidos de `egonex-ai/understand-anything` para `knowifylab/understand-anything` (confirmado pelo redirecionamento HTTP 307 da URL antiga para a nova); ver [KnowifyLab/Understand-Anything](../../../../repos/github.com/knowifylab/understand-anything.md) para o que mudou no repositório. Esta atualização corrigiu apenas os campos de origem (`author`, `source_url`, `url`) e os links desta página; o conteúdo da skill abaixo não foi reconsultado na página de origem nesta rodada — segue como documentado em 2026-10-19.
+
 ## O que é
 
-A skill `understand`, publicada por [egonex-ai](../../../../entities/egonex-ai.md) no repositório `egonex-ai/understand-anything`, é uma das skills do plugin Understand Anything. Ela transforma o agente em um pipeline de análise de código: em vez de responder perguntas lendo arquivos, o agente varre o projeto, analisa arquivos em lotes, monta um grafo, identifica camadas arquiteturais, gera um tour guiado e valida o resultado.
+A skill `understand`, publicada por [KnowifyLab](../../../../entities/knowifylab.md) (antes `egonex-ai`) no repositório `knowifylab/understand-anything`, é uma das skills do plugin Understand Anything. Ela transforma o agente em um pipeline de análise de código: em vez de responder perguntas lendo arquivos, o agente varre o projeto, analisa arquivos em lotes, monta um grafo, identifica camadas arquiteturais, gera um tour guiado e valida o resultado.
 
 O artefato principal é `knowledge-graph.json`, gravado em `.ua/` (ou no diretório legado `.understand-anything/` quando ele já existe). Segundo a página, esse arquivo alimenta o dashboard interativo do projeto.
 
@@ -58,10 +60,10 @@ O texto descreve guardas relevantes: conteúdo de README e manifestos é tratado
 
 ## Instalação e uso
 
-Comando publicado na página de origem:
+Comando publicado na página de origem (owner atualizado nesta ingestão; **A verificar**: se a página de origem já reflete o mesmo comando ou ainda cita o owner antigo):
 
 ```bash
-npx skills add https://github.com/egonex-ai/understand-anything --skill understand
+npx skills add https://github.com/knowifylab/understand-anything --skill understand
 ```
 
 Depois de instalar, o acionamento é por slash command:
@@ -113,18 +115,19 @@ Exemplos derivados do método publicado, não instruções oficiais:
 - **Instruções de terceiros.** Instalar a skill coloca um pipeline e subagentes no seu agente; revise o `SKILL.md` e as referências antes de usar em repositório sensível.
 - **Saída em diretório do projeto.** O grafo e arquivos intermediários ocupam espaço e podem conter nomes, caminhos e resumos de código; trate como dado do projeto.
 - **Auditorias de segurança.** A página lista Gen Agent Trust Hub, Socket e Snyk como "Pass" em 2026-10-19; isso não é auditoria do conteúdo da skill nem garantia de comportamento.
+- **Transferência de propriedade não reconsultada.** O repositório-fonte mudou de `egonex-ai` para `knowifylab` (ver nota no topo); os números de catálogo e as auditorias "Pass" abaixo vêm da consulta de 2026-10-19 e não foram reconfirmados nesta atualização pontual.
 
 ## Estado e adoção
 
 - **Versão da skill:** não publicada na página (observada em 2026-10-19).
-- **Catálogo:** 5,0 mil instalações, primeira aparição em 2026-03-16, três auditorias "Pass" (observado em 2026-10-19).
-- **Repositório-fonte:** MIT, TypeScript, ~86,9 mil stars, ~7,3 mil forks; último push em 2026-10-12; commit `f2d0164f72fe678805c34245a6df36acededfebd` (metadados e árvore consultados via API em 2026-10-19).
+- **Catálogo:** 5,0 mil instalações, primeira aparição em 2026-03-16, três auditorias "Pass" (observado em 2026-10-19; não reconsultado em 2026-12-31).
+- **Repositório-fonte:** MIT, TypeScript; ver [KnowifyLab/Understand-Anything](../../../../repos/github.com/knowifylab/understand-anything.md) para estrelas, forks e commit atualizados em 2026-12-31.
 - **Preço:** gratuito.
 
 ## Relações
 
-- **Autor:** [egonex-ai](../../../../entities/egonex-ai.md).
-- **Repositório-fonte:** [egonex-ai/understand-anything](https://github.com/egonex-ai/understand-anything) — o plugin contém outras skills (`understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, `understand-onboard`), segundo a árvore consultada.
+- **Autor:** [KnowifyLab](../../../../entities/knowifylab.md) (antes `egonex-ai`).
+- **Repositório-fonte:** [knowifylab/understand-anything](https://github.com/knowifylab/understand-anything) — o plugin contém outras skills (`understand-chat`, `understand-dashboard`, `understand-diff`, `understand-domain`, `understand-explain`, `understand-figma`, `understand-knowledge`, `understand-onboard`), segundo a árvore consultada em 2026-10-19.
 - **Conceitos:** [Grafo de conhecimento de código](../../../../concepts/grafo-de-conhecimento-de-codigo.md), [Agent skills](../../../../concepts/agent-skills.md), [Memória de agente](../../../../concepts/memoria-de-agente.md).
 - **Alternativas:** [Graphify-Labs/graphify](../../../../repos/github.com/graphify-labs/graphify.md) — grafo determinístico via tree-sitter, sem LLM no código; [DeusData/codebase-memory-mcp](../../../../repos/github.com/deusdata/codebase-memory-mcp.md) — servidor MCP de grafo persistente.
 
@@ -136,8 +139,9 @@ Exemplos derivados do método publicado, não instruções oficiais:
 - Como a skill lida com monorepos, submódulos e múltiplos projetos no mesmo repositório?
 - O caminho incremental é confiável o suficiente para uso em CI?
 - Como as outras skills do plugin se combinam com `understand`?
+- A página do skills.sh já reflete o novo owner (`knowifylab`) em todo o seu conteúdo, ou só a URL redireciona?
 
 ## Fontes
 
-- Página de origem: https://www.skills.sh/egonex-ai/understand-anything/understand (consultada em 2026-10-19). A página publica o `SKILL.md`, incluindo fases, opções e guardas.
-- Repositório-fonte: https://github.com/egonex-ai/understand-anything (metadados e árvore consultados via API do GitHub em 2026-10-19; commit `f2d0164f72fe678805c34245a6df36acededfebd`). O repositório não foi clonado e o `SKILL.md` cru não foi lido.
+- Página de origem: https://www.skills.sh/egonex-ai/understand-anything/understand (consultada em 2026-10-19; redireciona com HTTP 307 para https://www.skills.sh/knowifylab/understand-anything/understand, confirmado em 2026-12-31). A página publica o `SKILL.md`, incluindo fases, opções e guardas.
+- Repositório-fonte: https://github.com/knowifylab/understand-anything (metadados e árvore consultados via API do GitHub em 2026-10-19 sob o nome anterior `egonex-ai/understand-anything`; transferência de propriedade confirmada em 2026-12-31). O repositório não foi clonado e o `SKILL.md` cru não foi lido.

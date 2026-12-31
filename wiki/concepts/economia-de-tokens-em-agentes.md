@@ -54,7 +54,7 @@ O README do `caveman` cita três avaliações independentes: Adobe Research (cus
 - [juliusbrussee/caveman](../repos/github.com/juliusbrussee/caveman.md) — implementação mais completa: voz, compressão de entrada, roteamento, blocks, compressão de memória e browser.
 - [Graphify-Labs/graphify](../repos/github.com/graphify-labs/graphify.md) — grafo de código consultável como alternativa a reler arquivos.
 - [DeusData/codebase-memory-mcp](../repos/github.com/deusdata/codebase-memory-mcp.md) — servidor MCP que reivindica cerca de 120× menos tokens ao responder perguntas estruturais.
-- [Egonex-AI/Understand-Anything](../repos/github.com/egonex-ai/understand-anything.md) — grafo interativo que substitui leitura repetida de código por consultas.
+- [KnowifyLab/Understand-Anything](../repos/github.com/knowifylab/understand-anything.md) — grafo interativo que substitui leitura repetida de código por consultas.
 - [Ponytail](../repos/github.com/dietrichgebert/ponytail.md) — reduz tokens como efeito colateral de escrever menos código.
 - [virgiliojr94/book-to-skill](../repos/github.com/virgiliojr94/book-to-skill.md) — converte um livro inteiro em uma skill com capítulos carregados sob demanda; só a estruturação inicial paga o custo de reler o livro, não cada consulta — 24×–51× menos tokens que despejar o livro no contexto, medido pelo próprio projeto.
 

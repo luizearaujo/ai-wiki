@@ -22,7 +22,7 @@ tags: [visualizacao-de-arquitetura, plugin-de-agente, claude-code, codex, saude-
 
 Floorplan ataca o problema de "construí com ajuda de IA e funciona, mas não sei como se encaixa": gera o diagrama que ninguém desenhou. É voltado a quem constrói com IA e não lê código (entendimento sem ler o código), a equipes (onboarding) e a quem trabalha com agentes (ver exatamente o que uma IA tocou e por quê, a cada mudança).
 
-O README posiciona o projeto explicitamente contra dois concorrentes, com uma tabela comparativa própria: [tt-a1i/archify](../tt-a1i/archify.md) (diagramas polidos para explicar algo a alguém, não para auditoria) e [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md) (grafo de conhecimento de desenvolvedor, função a função, para bases de código grandes). A posição que o próprio README reivindica é "entender e checar um app que você já construiu", com três diferenciais que diz serem exclusivos: Health check, "Recent work" (o que a IA acabou de mudar) e blueprints a partir de PRD.
+O README posiciona o projeto explicitamente contra dois concorrentes, com uma tabela comparativa própria: [tt-a1i/archify](../tt-a1i/archify.md) (diagramas polidos para explicar algo a alguém, não para auditoria) e [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md) (grafo de conhecimento de desenvolvedor, função a função, para bases de código grandes; sob a organização Egonex-AI quando este README foi lido). A posição que o próprio README reivindica é "entender e checar um app que você já construiu", com três diferenciais que diz serem exclusivos: Health check, "Recent work" (o que a IA acabou de mudar) e blueprints a partir de PRD.
 
 ## Como funciona
 
@@ -52,7 +52,7 @@ Exemplos citados no próprio README como prompts de exemplo, não como lista exa
 ## Quando usar (e quando não usar)
 
 - **Use quando:** você (ou sua equipe) construiu uma aplicação majoritariamente com ajuda de IA e quer visualizar como as partes se conectam, checar riscos comuns de apps "vibe-coded" (chaves expostas ao navegador, tabelas Supabase ou regras Firebase abertas, webhooks Stripe falsificáveis, endpoints sem autenticação) ou acompanhar o que um agente alterou e por quê.
-- **Evite quando:** o objetivo é um diagrama polido para uma apresentação, um documento ou uma ideia que não é código — o próprio README recomenda [tt-a1i/archify](../tt-a1i/archify.md) para isso; ou quando o objetivo é um grafo de conhecimento função a função de uma base de código grande — o README recomenda [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md).
+- **Evite quando:** o objetivo é um diagrama polido para uma apresentação, um documento ou uma ideia que não é código — o próprio README recomenda [tt-a1i/archify](../tt-a1i/archify.md) para isso; ou quando o objetivo é um grafo de conhecimento função a função de uma base de código grande — o README recomenda [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md).
 
 ## Limitações e cuidados
 
@@ -72,7 +72,7 @@ Exemplos citados no próprio README como prompts de exemplo, não como lista exa
 
 - **Mantido por:** [Hayden Smith (haydenschmitty)](../../../entities/haydenschmitty.md).
 - **Conceitos:** [Grafo de conhecimento de código](../../../concepts/grafo-de-conhecimento-de-codigo.md) — representação persistente e consultável ("Ask the map"), mas organizada em cards descritos em inglês simples, não em grafo de símbolos; [Plugins de agente](../../../concepts/plugins-de-agente.md) e [Agent skills](../../../concepts/agent-skills.md) — distribuído como plugin de marketplace para Claude Code e Codex, sem dependências e sem servidor MCP próprio.
-- **Alternativas (citadas pelo próprio README):** [tt-a1i/archify](../tt-a1i/archify.md) — diagramas polidos para comunicação, não para auditoria contínua; [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md) — grafo de conhecimento função a função para bases de código grandes.
+- **Alternativas (citadas pelo próprio README):** [tt-a1i/archify](../tt-a1i/archify.md) — diagramas polidos para comunicação, não para auditoria contínua; [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md) — grafo de conhecimento função a função para bases de código grandes.
 
 ## Perguntas abertas
 

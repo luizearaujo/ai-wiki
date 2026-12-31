@@ -80,7 +80,7 @@ Exemplos derivados do README; não são instruções oficiais além do que ele p
 ## Quando usar (e quando não usar)
 
 - **Use quando:** o objetivo é busca local (sem enviar conteúdo a um provedor) sobre uma coleção de Markdown/notas/documentação que já existe no disco, com saída pronta para consumo por agente (`--json`, `--files`) e sem exigir infraestrutura de embeddings própria.
-- **Evite quando:** o objetivo é visualizar como as páginas se conectam (grafo, clustering, navegação visual) — nesse caso [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md) ou [Graphify-Labs/graphify](../graphify-labs/graphify.md) respondem melhor; QMD é busca, não grafo.
+- **Evite quando:** o objetivo é visualizar como as páginas se conectam (grafo, clustering, navegação visual) — nesse caso [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md) ou [Graphify-Labs/graphify](../graphify-labs/graphify.md) respondem melhor; QMD é busca, não grafo.
 - **Evite quando:** CPU/GPU é muito limitada para rodar três modelos GGUF locais (ainda que pequenos) — `--no-rerank` reduz custo, mas abandona a etapa que o próprio README aponta como a que mais eleva a qualidade.
 
 ## Limitações e cuidados
@@ -105,7 +105,7 @@ Exemplos derivados do README; não são instruções oficiais além do que ele p
 - Mantido por: [Tobias Lütke (tobi)](../../../entities/tobi.md).
 - Conceitos: [Wiki pessoal com LLMs](../../../concepts/wiki-pessoal-com-llms.md) — citado nesse concept como a ferramenta de referência para busca local em escala além do que `index.md` sozinho resolve; [Model Context Protocol](../../../concepts/model-context-protocol.md) — expõe servidor MCP nativo.
 - Análise: [Indexação da ai-wiki](../../../analyses/indexacao-da-ai-wiki.md) — avaliação original que motivou esta ingestão, comparando QMD a Understand-Anything e Graphify para indexar esta própria wiki.
-- Alternativas de grafo (não de busca) já documentadas: [Egonex-AI/Understand-Anything](../egonex-ai/understand-anything.md), [Graphify-Labs/graphify](../graphify-labs/graphify.md).
+- Alternativas de grafo (não de busca) já documentadas: [KnowifyLab/Understand-Anything](../knowifylab/understand-anything.md), [Graphify-Labs/graphify](../graphify-labs/graphify.md).
 
 ## Perguntas abertas
 
